@@ -13,19 +13,19 @@ export const Project = () => {
   const projects = [
     {
       id: 1,
-      title: t("home.projects.items.beautyStore.title"),
-      description: t("home.projects.items.beautyStore.description"),
-      image: projectImage1,
-      technologies: ["HTML", "CSS", "JavaScript"],
-      githubUrl: "https://sepidehgolshani.github.io/SGcosmetics/",
-    },
-    {
-      id: 2,
       title: t("home.projects.items.electronicsStore.title"),
       description: t("home.projects.items.electronicsStore.description"),
       image: projectImage2,
       technologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "React"],
       githubUrl: "https://sepidehgolshani.github.io/SG-Store/",
+    },
+    {
+      id: 2,
+      title: t("home.projects.items.beautyStore.title"),
+      description: t("home.projects.items.beautyStore.description"),
+      image: projectImage1,
+      technologies: ["HTML", "CSS", "JavaScript"],
+      githubUrl: "https://sepidehgolshani.github.io/SGcosmetics/",
     },
     {
       id: 3,
