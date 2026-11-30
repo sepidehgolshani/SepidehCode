@@ -1,0 +1,971 @@
+/* ------------------------------------------------------------------------
+   Common CSS between Signup, Signin, ForgetPassword, ConfirmPassword pages
+------------------------------------------------------------------------ */
+.back-btn {
+  border: none;
+  background-color: transparent !important;
+  border-radius: 50% !important;
+  width: 40px; /* Ensures perfect circle */
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  position: relative;
+  left: -15px;
+  font-size: 24px;
+  margin-bottom: 0px;
+}
+
+.light .back-btn {
+  color: #777;
+}
+
+.light .back-btn:hover {
+  background: #e9eeff !important;
+}
+
+.back-btn:active {
+  transform: scale(0.97);
+}
+
+.light .back-btn:active {
+  background: #ecf0fd;
+}
+
+.dark .back-btn {
+  color: #b4b4b4;
+}
+
+.dark .back-btn:hover {
+  color: #f5f5f5;
+  background: rgba(255, 255, 255, 0.04) !important;
+}
+
+.dark .back-btn:active {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* ----------------------------------
+ INPUT
+---------------------------------- */
+.custom-input-label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.light .custom-input-label {
+  color: #1a1a1a;
+}
+
+.dark .custom-input-label {
+  color: #8e8e8e;
+}
+
+.input-icon-wrapper,
+.select-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon-wrapper .input-icon,
+.select-icon-wrapper .select-icon {
+  position: absolute;
+  left: 16px;
+  z-index: 2;
+  color: #555b78;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.dark .input-icon-wrapper .input-icon,
+.dark .select-icon-wrapper .select-icon {
+  color: #b4b4b4;
+}
+
+.custom-input,
+.custom-select {
+  width: 100%;
+  height: 48px !important;
+  padding: 8px 12px 8px 48px !important;
+  border-radius: 12px;
+  box-shadow: none !important;
+  outline: none !important;
+  font-size: 15px;
+  background-color: transparent !important;
+}
+
+.light .custom-input,
+.light .custom-select {
+  border: 1px solid #d1d5db !important;
+  color: #111216;
+}
+
+.dark .custom-input,
+.dark .custom-select {
+  color: #f5f5f5;
+  border: 1px solid #424242;
+  background: transparent !important;
+}
+
+.custom-input:focus,
+.custom-select:focus {
+  outline: none !important;
+  background-color: transparent;
+}
+
+.auth-layout .custom-input:focus,
+.auth-layout .custom-select:focus {
+  border-color: #0071e3 !important;
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.15) !important;
+}
+
+.dark .auth-layout .custom-input:focus,
+.dark .auth-layout .custom-select:focus {
+  border-color: #b4a7f5 !important;
+  box-shadow: 0 0 0 3px rgba(180, 167, 245, 0.15) !important;
+}
+
+.custom-input::placeholder {
+  font-size: 14px !important;
+}
+
+.dark .new-password-section .custom-input::placeholder {
+  color: #636366;
+}
+
+.form-floating > label {
+  font-size: 16px !important;
+  color: #8e8e8e;
+}
+
+.custom-input.is-invalid,
+.custom-select.is-invalid {
+  background-image: none !important;
+}
+
+.invalid-feedback {
+  display: block;
+  font-size: 0.8rem;
+  margin-top: 1px;
+  margin-left: 4px;
+}
+
+.form-control.is-invalid ~ label {
+  /* ~ name is tilda => means the label who comes after form-control and has is-invalid classes */
+  color: #dc3545;
+  font-size: 1rem;
+  font-weight: 500 !important;
+}
+
+/* ----------------------------------
+   CUSTOM SELECT
+---------------------------------- */
+select {
+  font-size: 14px !important;
+}
+
+select option {
+  font-size: 14px;
+}
+
+.custom-select option {
+  font-size: 14px !important;
+}
+
+.dark .custom-select option {
+  background-color: #0f0f0f;
+  color: #e5e5e5;
+}
+
+/* ----------------------------------
+   CUSTOM SELECT FLOATING
+---------------------------------- */
+.custom-select-floating {
+  position: relative;
+}
+
+.custom-select-floating > .custom-select {
+  height: 48px !important;
+  padding: 16px 16px 0px !important;
+}
+
+/* Default: label centered and large for Data of Birth */
+.custom-select-floating > label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  margin: 0;
+  font-size: 14px !important;
+  font-weight: 400;
+  color: #777;
+  transform: none !important;
+  transition: all 0.2s ease;
+  pointer-events: none;
+}
+
+/* Focus: label moves up and becomes smaller */
+.custom-select-floating > .custom-select:focus ~ label {
+  align-items: flex-start;
+  padding-top: 5px;
+  padding-left: 16px;
+  font-size: 12px !important;
+}
+
+/* After selecting a value: keep label floating */
+.custom-select-floating
+  > .custom-select:has(option:checked:not([value=""]))
+  ~ label {
+  align-items: flex-start;
+  padding-top: 5px;
+  padding-left: 16px !important;
+  font-size: 12px !important;
+}
+
+/* ----------------------------------
+   PaASWORD
+---------------------------------- */
+.password-toggle {
+  position: absolute;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border: none;
+  background: transparent;
+  color: #555b78;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dark .password-toggle {
+  color: #b4b4b4;
+}
+
+/* ----------------------------------
+   BUTTON
+---------------------------------- */
+.auth-btn {
+  width: 100%;
+  padding: 12px 20px !important;
+  border-radius: 12px !important;
+  outline: none;
+  box-shadow: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.auth-btn:active {
+  transform: scale(0.99);
+}
+
+/* ------------------------------------------------------------------------
+SUCCESS MODAL
+------------------------------------------------------------------------ */
+.success-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 30, 48, 0.48);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1050;
+}
+
+.dark .success-modal-overlay {
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.success-modal {
+  width: 100%;
+  max-width: 420px;
+  padding: 28px 28px 15px;
+  background: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 24px;
+  box-shadow: 0 24px 70px rgba(20, 30, 48, 0.2);
+  text-align: center;
+}
+
+.dark .success-modal {
+  background: #1c1c1e;
+  border: 1px solid #38383a;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
+}
+
+.success-modal h3 {
+  font-weight: 600;
+  font-size: 28px;
+  margin-bottom: 16px;
+  letter-spacing: -0.22px;
+  line-height: 1.2;
+}
+
+.dark .success-modal h3 {
+  color: #f5f5f7;
+}
+
+.success-modal p {
+  font-size: 14px;
+  color: #555b78;
+}
+
+.dark .success-modal p {
+  color: #a1a1a6;
+}
+
+.modal-icon-wrapper {
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #e5f7f0;
+  color: #18a859;
+}
+
+.dark .modal-icon-wrapper {
+  background-color: rgba(48, 209, 88, 0.12);
+  color: #30d158;
+}
+
+.modal-check-icon {
+  font-size: 40px;
+  color: #31be94;
+}
+
+.dark .modal-check-icon {
+  color: #30d158;
+}
+
+/* ------------------------------------------------------------------------
+ FORGET PASSWORD PAGE
+------------------------------------------------------------------------ */
+.auth-layout {
+  min-height: calc(100dvh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(48px, 5dvh, 64px) 20px 70px !important;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  background: #fafafa !important;
+  border: 1px solid #e5e5e7;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.dark .auth-card {
+  background-color: #1c1c1e !important;
+  border: 1px solid #24282b !important;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.28);
+}
+
+.auth-form {
+  width: 100%;
+  padding: 20px 50px 30px;
+}
+
+.form-icon-wrapper {
+  position: relative;
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 40px;
+}
+
+.light .form-icon-wrapper {
+  background-color: #e8f2ff;
+  color: #0071e3;
+}
+
+.dark .form-icon-wrapper {
+  background-color: #262338;
+  color: #b4a7f5;
+}
+
+.form-check-icon {
+  position: absolute;
+  bottom: 18px;
+  right: 14px;
+  border-radius: 50%;
+  background-color: whitesmoke;
+  color: #36c995;
+  font-size: 24px;
+}
+
+.auth-form h3 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -0.22px;
+  color: #25203b;
+  margin-bottom: 8px;
+}
+
+.dark .auth-form h3 {
+  color: #f5f5f5;
+}
+
+.auth-form p {
+  text-align: center !important;
+  font-size: 14px;
+  margin: 0 auto 14px;
+  line-height: 1.5;
+}
+
+.dark .auth-form p {
+  color: #d1d5db;
+}
+
+.dark .auth-form p {
+  color: #a1a1aa;
+}
+
+.light .custom-btn {
+  background: #0071e3;
+  color: #ffffff;
+  margin: 24px 0px 16px !important;
+}
+
+.dark .custom-btn {
+  background: #b4a7f5;
+  border: 1px solid #b4a7f5;
+  color: #171321;
+  margin: 24px 0px 16px !important;
+}
+
+.light .custom-btn:hover {
+  background: #0062cc;
+  color: #ffffff;
+}
+
+.dark .custom-btn:hover {
+  background: #a396e8 !important;
+  border-color: #a396e8;
+  color: #171321;
+}
+
+.light .custom-btn:active {
+  background: #005bb5;
+  color: #ffffff !important;
+  transform: scale(0.98);
+  box-shadow: none;
+}
+
+.dark .custom-btn:active {
+  background: #9285d9;
+  border-color: #9285d9;
+  color: #171321;
+  transform: scale(0.98);
+  box-shadow: none;
+}
+
+/* GRAY BUTTON */
+.light .gray-btn {
+  background: #e5e7eb;
+  border: 1px solid #e5e7eb;
+}
+
+.light .gray-btn:hover {
+  background: #dbdbdb;
+}
+
+.light .gray-btn:active {
+  background: #f2f2f3 !important;
+  border: 1px solid #f2f2f3 !important;
+}
+
+.dark .gray-btn {
+  background: #2f2f2f;
+  color: #f5f5f5;
+  border: 1px solid #2f2f2f;
+}
+
+.dark .gray-btn:hover {
+  background: #3a3a3a;
+}
+
+.dark .gray-btn:active {
+  background: #252525 !important;
+  border: 1px solid #252525;
+}
+
+/******** FORM FLOATING ********/
+.form-floating > .form-control {
+  height: 50px !important;
+  min-height: 50px !important;
+  padding: 12px !important;
+}
+
+.form-floating > .form-control:focus,
+.form-floating > .form-control:not(:placeholder-shown) {
+  padding-top: 26px !important;
+  padding-bottom: 4px !important;
+}
+
+.form-floating > label {
+  padding: 12px;
+}
+
+/* ------------------------------------------------------------------------
+CONFIRM ACCOUNT
+------------------------------------------------------------------------ */
+/* OTP (One-Time Password) INPUT */
+.otp-wrapper {
+  width: 100%;
+}
+
+.otp-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  direction: ltr;
+  width: 100%;
+  margin-bottom: 6px;
+}
+
+.otp-input {
+  flex: 1 1 0;
+  width: auto !important;
+  max-width: 46px;
+  min-width: 0;
+  height: 50px;
+  border-radius: 9px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  outline: none;
+}
+
+.light .otp-input {
+  background-color: #ffffff;
+  color: #25203b;
+  border: 1px solid #d8d3e4;
+}
+
+.dark .otp-input {
+  background-color: #171717;
+  color: #f5f5f5;
+  border: 1px solid #24282b;
+}
+
+.otp-input:focus {
+  border-color: #0071e3 !important;
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.15) !important;
+}
+
+.dark .otp-input:focus {
+  border-color: #8b80c9 !important;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(139, 128, 201, 0.15) !important;
+}
+
+.otp-input:focus {
+  border-color: #9580f5;
+  box-shadow: 0 0 0 3px rgba(149, 128, 245, 0.12);
+}
+
+/******** TOAST ********/
+.custom-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 1055;
+  width: 370px;
+  max-width: calc(100vw - 32px);
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e2eee7;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(16, 22, 46, 0.12);
+  line-height: 1.5;
+  letter-spacing: normal;
+  animation: toast-appear 0.3s ease-out;
+}
+
+.toast-icon {
+  color: #22a06b;
+  font-size: 22px;
+  margin-bottom: 8px;
+  margin-right: 7px;
+}
+
+.custom-toast .toast-title {
+  padding: 5px 0 6px;
+  color: #10162e;
+  font-size: 16px;
+}
+
+.custom-toast .toast-text {
+  color: #697695;
+  font-size: 14px;
+  text-align: left !important;
+  margin-left: 32px !important;
+}
+
+@keyframes toast-appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+@media (max-width: 991.98px) {
+  .auth-layout {
+    align-items: flex-start !important;
+    padding: clamp(64px, 10dvh, 120px) 24px 100px;
+  }
+
+  .forget-password-form,
+  .delete-account-form,
+  .new-password-form,
+  .confirm-account-form {
+    padding: 30px 40px 36px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+@media (max-width: 767.98px) {
+  .auth-layout {
+    align-items: flex-start;
+    padding: clamp(40px, 8dvh, 96px) 20px 32px !important;
+  }
+
+  /* Back button */
+  .back-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 22px;
+    margin-bottom: 8px;
+    margin-left: 5px;
+  }
+
+  /* Inputs */
+  .custom-input,
+  .custom-select {
+    font-size: 14px !important;
+  }
+
+  .form-control::placeholder {
+    font-size: 12px !important;
+  }
+
+  .custom-input-label {
+    font-size: 14px !important;
+  }
+
+  .form-floating > label {
+    font-size: 14px !important;
+  }
+
+  .invalid-feedback {
+    font-size: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  /* Password toggle */
+  .password-toggle {
+    right: 12px;
+    min-width: 32px;
+    min-height: 32px;
+  }
+
+  /* Authentication buttons */
+  .auth-btn {
+    padding: 12px 14px !important;
+    font-size: 14px;
+  }
+
+  /* Password recovery and confirmation cards */
+  .auth-layout {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .auth-card {
+    width: 100%;
+    max-width: 430px;
+    border-radius: 16px;
+  }
+
+  .auth-form {
+    padding: 24px 20px 24px !important;
+  }
+
+  .auth-form h3 {
+    font-size: 25px;
+    line-height: 1.3;
+  }
+
+  .auth-form p {
+    max-width: 100%;
+    font-size: 14px;
+  }
+
+  .form-icon-wrapper {
+    width: 76px;
+    height: 76px;
+    margin-bottom: 20px;
+    font-size: 34px;
+  }
+
+  .form-check-icon {
+    bottom: 12px;
+    right: 10px;
+    font-size: 21px;
+  }
+
+  /* OTP */
+  .otp-container {
+    gap: 5px;
+  }
+
+  .otp-input {
+    max-width: 46px;
+    height: 46px;
+    border-radius: 8px;
+    font-size: 16px;
+  }
+
+  /* Success modal */
+  .success-modal {
+    width: calc(100% - 32px);
+    max-width: 420px;
+    padding: 24px 20px 18px;
+    border-radius: 20px;
+  }
+
+  .success-modal h3 {
+    font-size: 25px;
+  }
+
+  .success-modal p {
+    line-height: 1.6;
+  }
+
+  .modal-icon-wrapper {
+    width: 76px;
+    height: 76px;
+  }
+
+  .modal-check-icon {
+    font-size: 34px;
+  }
+
+  /* Toast notification */
+  .custom-toast {
+    right: 12px;
+    bottom: 12px;
+    width: auto;
+    max-width: calc(100vw - 24px);
+    padding: 14px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+@media (max-width: 359.98px) {
+  .custom-select-floating > label {
+    padding: 0 10px;
+  }
+
+  .custom-select {
+    background-image: none !important;
+  }
+
+  .auth-layout {
+    padding: 50px 18px !important;
+  }
+
+  .auth-form {
+    padding: 20px 14px 24px;
+  }
+
+  .auth-form h3 {
+    font-size: 22px;
+  }
+
+  .otp-container {
+    gap: 4px;
+  }
+
+  .otp-input {
+    max-width: 40px;
+    height: 42px;
+    font-size: 14px;
+  }
+
+  .success-modal {
+    padding: 20px 16px;
+  }
+}
+
+/* ==========================================
+   PERSIAN SIGN IN - RTL INPUT STYLING
+   ========================================== */
+
+html[lang="fa"] .back-btn {
+  left: auto;
+  right: -15px;
+}
+
+html[lang="fa"] .back-btn svg {
+  transform: rotate(180deg);
+}
+
+html[lang="fa"] .custom-input {
+  direction: rtl !important; /* Type text from right to left */
+  text-align: right !important; /* Align text to the right */
+}
+
+html[lang="fa"] .form-floating > label {
+  right: 11px;
+  left: auto;
+  width: 100%;
+  direction: rtl;
+  text-align: right;
+  transform-origin: right top;
+}
+
+html[lang="fa"] .form-floating .custom-input {
+  padding-right: 20px !important;
+  padding-left: 20px !important;
+}
+
+/* Persian input labels */
+html[lang="fa"] .custom-input-label {
+  direction: rtl;
+  text-align: right;
+  display: block;
+}
+
+/* Move email and lock icons to the right */
+html[lang="fa"] .input-icon {
+  left: auto; /* Remove English left positioning */
+  right: 15px; /* Position icon on the right */
+}
+
+/* Move password eye icon to the left */
+html[lang="fa"] .password-toggle {
+  right: auto; /* Remove English right positioning */
+  left: 15px; /* Position eye icon on the left */
+}
+
+/* Add space for the right-side icons */
+html[lang="fa"] .custom-input {
+  padding-right: 45px !important;
+  padding-left: 15px !important;
+}
+
+/* Persian validation messages */
+html[lang="fa"] .invalid-feedback {
+  direction: rtl;
+  text-align: right;
+}
+
+html[lang="fa"] .text-danger {
+  direction: rtl;
+  text-align: right;
+}
+
+/* PERSIAN - GENDER & DATE OF BIRTH SELECTS */
+html[lang="fa"] .custom-select {
+  direction: rtl; /* Set Persian text direction */
+  text-align: right; /* Align selected text to the right */
+  background-position: left 12px center; /* Move Bootstrap arrow to the left */
+}
+
+html[lang="fa"] .custom-select#gender {
+  padding-right: 45px !important;
+}
+
+/* Persian select labels */
+html[lang="fa"] .form-label {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Move Gender icon to the right */
+html[lang="fa"] .select-icon {
+  left: auto; /* Remove English left positioning */
+  right: 15px; /* Move icon to the right */
+} /* Persian - Day and Month only */
+
+/* Move Day and Month floating labels to the right */
+html[lang="fa"] .custom-select-floating label[for="day"],
+html[lang="fa"] .custom-select-floating label[for="month"] {
+  left: auto;
+  text-align: right;
+}
+
+@media (max-width: 575.98px) {
+  html[lang="fa"] .back-btn {
+    right: -10px;
+  }
+}
+
+/* ==========================================
+   PERSIAN - FORGET PASSWORD, 
+========================================== */
+html[lang="fa"] .auth-card {
+  direction: rtl;
+}
+
+html[lang="fa"] .custom-toast {
+  direction: rtl;
+  text-align: right;
+}
+
+html[lang="fa"] .custom-toast .toast-content {
+  direction: rtl;
+  text-align: right;
+}
+
+html[lang="fa"] .custom-toast .toast-icon {
+  margin-right: 0;
+  margin-left: 10px;
+}
+
+html[lang="fa"] .custom-toast .toast-title {
+  text-align: right;
+}
+
+html[lang="fa"] .custom-toast .toast-text {
+  direction: rtl;
+  text-align: justify !important;
+  margin-left: 0 !important;
+  margin-right: 32px !important;
+}

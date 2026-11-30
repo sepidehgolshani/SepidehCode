@@ -1,0 +1,401 @@
+.navbar-wrapper {
+  width: 100%;
+}
+
+.custom-navbar {
+  position: relative;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+}
+
+.custom-navbar {
+  background-color: transparent;
+}
+
+/* BRAND -------------------------------------- */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  margin-right: 0;
+}
+
+.navbar-logo {
+  display: block;
+  width: 3rem;
+  height: auto;
+  object-fit: contain;
+}
+
+/* NAVBAR ICON -------------------------------------- */
+.navbar-icon {
+  border: none;
+  background-color: transparent;
+  border-radius: 50% !important;
+  padding: 6px 4px !important;
+  width: 32px; /* Ensures perfect circle */
+  height: 32px;
+  color: #6e6e73;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.dark .navbar-icon {
+  color: #a1a1a6;
+}
+
+.navbar-icon:hover {
+  color: #1d1d1f;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.dark .navbar-icon:hover {
+  color: #f5f5f7;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* NAVBAR HEADING -------------------------------------- */
+.nav-item-heading {
+  position: relative;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.custom-navbar .nav-item-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 6px;
+  width: 100%;
+  height: 1.5px;
+  background-color: #7c3aed;
+  opacity: 0;
+}
+
+.custom-navbar .nav-item-heading:hover::after {
+  opacity: 1;
+}
+
+.light .nav-item-heading .nav-link {
+  color: #374151;
+}
+
+.dark .nav-item-heading .nav-link {
+  color: #d4d4d4;
+}
+
+.custom-navbar .nav-item-heading .nav-link.active {
+  font-weight: 700 !important;
+}
+
+/* NAVBAR ICONs LIST -------------------------------------- */
+.navbar-icons-list {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  flex-shrink: 0;
+  gap: 5px;
+}
+
+/* CUSTOM DROPDOWN -------------------------------------- */
+.custom-dropdown {
+  position: relative;
+  border: none;
+}
+
+.custom-dropdown-btn {
+  border: none;
+  outline: none;
+  padding: 6px 4px !important;
+  font-size: 15px;
+  color: #374151;
+}
+
+.dark .custom-dropdown-btn {
+  color: #cbd5e1;
+}
+
+.custom-dropdown-chevron {
+  margin-left: 2px;
+  font-size: 13px;
+}
+
+.custom-dropdown .custom-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0; /* to open menu exactly below button */
+  left: auto; /* to open from left side */
+  min-width: 125px;
+  margin-top: 3px; /* margin from the button */
+  padding: 8px !important;
+  border: 1px solid #ebe5e7;
+  border-radius: 14px;
+  background-color: #f5f3f7;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  z-index: 1100;
+}
+
+.dark .custom-dropdown .custom-dropdown-menu {
+  background-color: #121212;
+  border: 1px solid #334155;
+}
+
+.custom-dropdown .custom-dropdown-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 3px 8px;
+  margin-bottom: 4px;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  transition: all 0.2s ease-in-out;
+}
+
+.dark .custom-dropdown .custom-dropdown-option {
+  color: #cbd5e1;
+}
+
+.custom-dropdown .custom-dropdown-option.selected {
+  background-color: #6335e8;
+  color: #ffffff;
+}
+
+.custom-dropdown .custom-dropdown-option:not(.selected):hover {
+  background-color: #ddd7ef;
+}
+
+.dark .custom-dropdown .custom-dropdown-option:not(.selected):hover {
+  color: #374151;
+}
+
+.custom-dropdown .custom-dropdown-check {
+  margin-left: auto;
+}
+
+/* HAMBURGER BUTTON -------------------------------------- */
+.navbar-toggler {
+  border: none !important;
+  outline: none;
+  box-shadow: none !important;
+}
+
+/* ===========================================
+TABLET 
+============================================*/
+@media (max-width: 991px) {
+  .mobile-menu-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+  }
+
+  .dark .mobile-menu-overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+  }
+
+  .navbar-collapse {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 340px;
+    max-width: 80vw;
+    height: 100vh;
+    background-color: #ffffff;
+    padding: 24px;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+    z-index: 1001;
+    overflow-y: auto;
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: all 0.35s ease;
+  }
+
+  .dark .navbar-collapse {
+    background-color: #0f1214;
+  }
+
+  .navbar-collapse.show {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .nav-item-heading {
+    margin: 7px 30px 0px 20px;
+  }
+
+  .mobile-menu-text {
+    color: #6c757d;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin: 30px 50px 0px 0px;
+    max-width: 100%;
+    text-align: justify;
+  }
+
+  .dark .mobile-menu-text {
+    color: #a3a3a3;
+  }
+
+  .mobile-signup-btn {
+    display: inline-block;
+    background-color: #212529;
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid #212529;
+    border-radius: 50px;
+    padding: 8px 16px;
+    margin-right: 14px;
+    transition: background-color 0.3s ease;
+  }
+
+  .mobile-signup-btn:focus {
+    transform: scale(0.97);
+  }
+
+  .mobile-signin-btn {
+    display: inline-block;
+    border: 1px solid #ffffff;
+    border-radius: 50px !important;
+    padding: 8px 16px;
+    color: #212529;
+    background-color: transparent;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+
+  .dark .mobile-signin-btn {
+    color: #cbd5e1;
+  }
+
+  .mobile-signin-btn:hover {
+    border-color: #212529;
+    color: #212529;
+  }
+
+  .mobile-signin-btn:focus {
+    transform: scale(0.97);
+  }
+
+  .dark .mobile-signin-btn:hover {
+    color: #212529;
+    border-color: #cbd5e1;
+    background-color: #cbd5e1;
+  }
+
+  .mobile-logout-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border: 1px solid #212529;
+    border-radius: 50px;
+    background-color: #212529;
+    color: #fff !important;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .mobile-logout-btn:focus {
+    transform: scale(0.97);
+  }
+}
+
+/* ===========================================
+MOBILE
+============================================*/
+@media (max-width: 576px) {
+  .nav-item-heading {
+    font-size: 0.95rem;
+  }
+
+  .mobile-menu-text {
+    max-width: 90%;
+    margin: 30px 20px 0px 0px;
+  }
+
+  .mobile-signin-btn,
+  .mobile-signup-btn,
+  .mobile-logout-btn {
+    font-size: 0.9rem;
+    padding: 7px 14px;
+  }
+}
+
+/* ==========================================
+   PERSIAN - NAVBAR
+   ========================================== */
+@media (min-width: 992px) {
+  html[lang="fa"] .custom-navbar .navbar-nav {
+    flex-direction: row-reverse !important;
+  }
+}
+
+html[lang="fa"] .custom-dropdown .custom-dropdown-check {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* ==========================================
+   PERSIAN - TABLET & MOBILE
+   ========================================== */
+@media (max-width: 991.98px) {
+  html[lang="fa"] .navbar-collapse .nav-item-heading {
+    margin: 7px 20px 0 28px;
+  }
+
+  /* Close button position */
+  html[lang="fa"] .navbar-collapse > .navbar-icon {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+  }
+
+  /* Persian mobile menu description */
+  html[lang="fa"] .mobile-menu-text {
+    direction: rtl;
+    text-align: justify;
+    margin: 20px 0 30px 24px !important;
+  }
+
+  html[lang="fa"] .navbar-nav > li.d-lg-none {
+    margin-left: 0 !important;
+    margin-right: 20px;
+    text-align: right;
+  }
+
+  /* Authentication buttons */
+  html[lang="fa"] .mobile-signup-btn {
+    margin-right: 0;
+    margin-left: 16px;
+  }
+
+  /* Logout icon and label */
+  html[lang="fa"] .mobile-logout-btn {
+    direction: rtl;
+  }
+
+  html[lang="fa"] .mobile-logout-btn svg {
+    margin-right: 0 !important;
+    margin-left: 0.5rem !important;
+  }
+}
+
+/* ==========================================
+   PERSIAN - MOBILE
+   ========================================== */
+@media (max-width: 576px) {
+  html[lang="fa"] .mobile-menu-text {
+    margin: 20px 0 0 0;
+  }
+}

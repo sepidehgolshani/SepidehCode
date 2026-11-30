@@ -1,0 +1,74 @@
+{
+  "header": {
+    "label": "HAKKIMDA",
+    "title": {
+      "firstLine": "Biraz da",
+      "secondLine": "kendimden"
+    },
+    "description": "Ben Sepideh, modern web geliştirmeye büyük ilgi duyan bir bilgisayar mühendisiyim. Özenli tasarımın işlevsellikle buluştuğu, temiz, duyarlı ve kullanıcı dostu web siteleri geliştirmekten keyif alıyorum. Şu anda Front-End geliştirmeye odaklanıyor ve uygulamalı projeler ile yeni teknolojiler aracılığıyla becerilerimi sürekli geliştiriyorum."
+  },
+
+  "professionalStory": {
+    "label": "HİKÂYEM",
+    "title": {
+      "firstLine": "Mühendislikten",
+      "secondLine": "Front-End Geliştirmeye"
+    },
+    "description": "Eğitim geçmişim Bilgi Teknolojileri alanında lisans derecesiyle başladı ve ardından Bilgisayar Mühendisliği alanında yüksek lisans derecesiyle devam etti. Öğrenme yolculuğum boyunca ağ teknolojileri, MCITP, Android ve uygulama geliştirme dahil olmak üzere teknolojinin farklı alanlarını keşfettim. Bugün odağım Front-End geliştirme üzerinde. HTML, CSS, JavaScript, Bootstrap ve React kullanarak duyarlı ve ilgi çekici web arayüzleri oluşturuyorum. Özellikle fikirleri ve tasarımları işlevsel web sitelerine dönüştürmekle ve gerçek dünya projeleri aracılığıyla becerilerimi sürekli geliştirmekle ilgileniyorum."
+  },
+
+  "careerJourney": {
+    "label": "KARİYER YOLCULUĞUM",
+    "presentYear": "2025 - Günümüz",
+    "items": {
+      "informationTechnology": {
+        "title": "Bilgi Teknolojileri",
+        "description": "Bilgi Teknolojileri alanında lisans eğitimimi tamamladım."
+      },
+      "networking": {
+        "title": "Ağ Teknolojileri ve MCITP",
+        "description": "Samatec Enstitüsünde ağ teknolojileri ve MCITP alanında mesleki eğitimimi tamamladım."
+      },
+      "computerEngineering": {
+        "title": "Bilgisayar Mühendisliği",
+        "description": "EMU'da Bilgisayar Mühendisliği alanında yüksek lisans eğitimimi tamamladım. Ağ teknolojilerine odaklandım ve bu alanda tez çalışması yaptım."
+      },
+      "androidDevelopment": {
+        "title": "Android ve Uygulama Geliştirme",
+        "description": "Android ve Java programlama ile uygulama geliştirme konularında eğitim aldım."
+      },
+      "webDevelopment": {
+        "title": "Programlama ve Web Geliştirme",
+        "description": "Python, Java, JavaScript, HTML, CSS, Bootstrap ve React aracılığıyla programlama becerilerimi geliştirdim."
+      },
+      "frontEndDevelopment": {
+        "title": "Front-End Geliştirme",
+        "description": "React ile gerçek dünya web projeleri geliştiriyor ve bir Front-End geliştirici olarak kendimi sürekli geliştiriyorum."
+      }
+    },
+    "myJourney": "YOLCULUĞUM"
+  },
+
+  "careerApproach": {
+    "label": "NASIL ÇALIŞIYORUM",
+    "title": "Yaklaşımım",
+    "approaches": {
+      "cleanCode": {
+        "title": "Temiz Kod",
+        "description": "İyi kodun temiz, düzenli ve anlaşılması kolay olması gerektiğine inanıyorum. Projelerin güvenilir kalmasını ve zaman içinde daha kolay geliştirilmesini sağlayan, bakımı kolay kodlar yazmaya odaklanıyorum."
+      },
+      "userFocused": {
+        "title": "Kullanıcı Odaklı",
+        "description": "Her web sitesi doğal hissettirmeli ve kullanımı kolay olmalıdır. Kullanıcıyı deneyimin merkezine koyan, duyarlı ve sezgisel arayüzler oluşturmaya odaklanıyorum."
+      },
+      "detailOriented": {
+        "title": "Detay Odaklı",
+        "description": "Küçük detaylar büyük farklar yaratabilir. Özenli ve tutarlı dijital deneyimler oluşturmak için yerleşim, boşluklar, tipografi, duyarlılık ve etkileşimlere dikkat ediyorum."
+      },
+      "continuousLearning": {
+        "title": "Sürekli Öğrenme",
+        "description": "Her zaman öğrenmek, denemek ve kendimi geliştirmek için fırsatlar arıyorum. Yeni teknolojileri keşfetmek ve öğrendiklerimi gerçek projelerde uygulamak, bir geliştirici olarak sürekli gelişmeme yardımcı oluyor."
+      }
+    }
+  }
+}

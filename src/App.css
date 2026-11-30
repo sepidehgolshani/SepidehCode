@@ -1,0 +1,32 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.App.light {
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+.App.dark {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/******** LIGHT & DARK MODE IMAGES ********/
+.light .light-mode-image {
+  display: block;
+}
+
+.light .dark-mode-image {
+  display: none;
+}
+
+.dark .dark-mode-image {
+  display: block;
+}
+
+.dark .light-mode-image {
+  display: none;
+}

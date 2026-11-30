@@ -1,0 +1,306 @@
+.projects-section {
+  padding: 80px 0px !important;
+  background-color: transparent;
+}
+
+/* ========================================= 
+PROJECT HEADING
+==========================================*/
+.project-heading {
+  text-align: center;
+  margin: 0 auto;
+  max-width: 800px;
+}
+
+.project-label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #6e6e73;
+  margin-bottom: 8px;
+}
+
+.dark .project-label {
+  color: #a1a1a6;
+}
+
+.project-heading-title {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  color: #1d1d1f;
+}
+
+.dark .project-heading-title {
+  color: #f5f5f7;
+}
+
+.project-text {
+  font-size: 16px;
+  color: #6e6e73;
+  margin-bottom: 20px !important;
+}
+
+.dark .project-text {
+  color: #a1a1a6;
+}
+
+/* ========================================= 
+PROJECT
+========================================= */
+.project-card {
+  height: 100%;
+  margin: 0 auto;
+  max-width: 430px !important;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #d1d1d6;
+  border-radius: 18px;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+.dark .project-card {
+  background: #1c1c1e;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  background: #f5f5f7;
+  border-color: #e5e5e7;
+}
+
+.dark .project-card:hover {
+  background: #2c2c2e;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ========================================= 
+Project Image 
+========================================= */
+.project-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+.project-image {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: all 0.4s ease;
+}
+
+.dark .project-image {
+  filter: brightness(
+    0.8
+  ); /* It is a CSS filter that makes the image darker, Normal is 1 */
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.04);
+}
+
+/* ========================================= 
+Project Content 
+========================================= */
+.project-content {
+  padding: 15px 20px;
+}
+
+.project-title {
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 700;
+  color: #1d1d1f;
+}
+
+.dark .project-title {
+  color: #f5f5f7;
+}
+
+.project-description {
+  margin: 0 auto 10px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #6e6e73;
+}
+
+.dark .project-description {
+  color: #a1a1a6;
+}
+
+/* =========================================
+ Technology Tags 
+ ========================================= */
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.project-tag {
+  padding: 6px 11px;
+  color: #4b5563;
+  background-color: #f5f5f7;
+  border-radius: 32px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.dark .project-tag {
+  color: #d2d2d7;
+  background-color: #2c2c2e;
+}
+
+.light .project-card:hover .project-tag {
+  background-color: #e8e8ed;
+}
+
+.dark .project-card:hover .project-tag {
+  background-color: #3a3a3c;
+}
+
+/* =========================================
+ GitHub Link 
+ ========================================= */
+.project-links {
+  display: flex;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid #e5e5e7;
+}
+
+.dark .project-links {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #1d1d1f;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: color 0.25s ease;
+}
+
+.dark .project-link {
+  color: #f5f5f7;
+}
+
+.project-link:hover {
+  color: #0066cc;
+}
+
+.dark .project-link:hover {
+  color: #d99aa5;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+@media (max-width: 991.98px) {
+  .projects-section {
+    padding: 70px 0px 90px !important;
+  }
+
+  .project-heading {
+    max-width: 600px;
+  }
+
+  .project-label {
+    font-size: 13px !important;
+  }
+
+  .project-heading-title {
+    font-size: 24px;
+  }
+
+  .project-text {
+    font-size: 15px !important;
+    margin-bottom: 25px !important;
+  }
+
+  .project-card {
+    max-width: 100%;
+  }
+
+  .project-image {
+    height: 170px;
+  }
+
+  .project-content {
+    padding: 15px;
+  }
+
+  .project-description {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+@media (max-width: 575.98px) {
+  .projects-section {
+    padding: 60px 20px 80px !important;
+  }
+
+  .project-label {
+    font-size: 12px !important;
+    letter-spacing: 0.18em;
+  }
+
+  .project-heading-title {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .project-text {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .project-image {
+    height: 170px;
+  }
+
+  .project-content {
+    padding: 14px 16px;
+  }
+
+  .project-title {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .project-description {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .project-tags {
+    gap: 7px;
+    margin-bottom: 12px;
+  }
+
+  .project-tag {
+    padding: 5px 10px;
+    font-size: 11.5px;
+  }
+
+  .project-links {
+    padding-top: 10px;
+  }
+
+  .project-link {
+    font-size: 0.8rem;
+  }
+}

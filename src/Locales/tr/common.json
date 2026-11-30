@@ -1,0 +1,109 @@
+{
+  "navbar": {
+    "links": {
+      "home": "Ana Sayfa",
+      "about": "Hakkımda",
+      "contact": "İletişim",
+      "faqs": "Sıkça Sorulan Sorular",
+      "ai": "Yapay Zekâ"
+    },
+    "mobile": {
+      "guestMessage": "En son bilgiler, kodlama eğitimleri ve güncellemeler için SepidehCode topluluğuna katılın. Yeni fikirler keşfedin, becerilerinizi geliştirin ve bir yazılım geliştirici olarak ilerleyin.",
+      "joinUs": "Bize Katılın",
+      "signIn": "Giriş Yap",
+      "memberMessage": "SepidehCode topluluğunun bir parçası olduğunuz için teşekkür ederiz.",
+      "memberMessageSecond": "Kodlama yolculuğunuzu destekleyecek yeni bilgiler, eğitimler ve heyecan verici güncellemeler için bizimle bağlantıda kalın.",
+      "loggingOut": "Çıkış yapılıyor...",
+      "logout": "Çıkış Yap"
+    },
+    "theme": {
+      "light": "Açık",
+      "dark": "Koyu"
+    },
+    "accessibility": {
+      "closeMenu": "Menüyü kapat",
+      "search": "Ara",
+      "profile": "Profil",
+      "chooseLanguage": "Dil seç",
+      "chooseTheme": "Renk temasını seç",
+      "toggleMenu": "Menüyü aç veya kapat"
+    }
+  },
+
+  "search": {
+    "placeholder": "Ara",
+    "quickLinks": {
+      "title": "Hızlı Bağlantılar",
+      "aboutMe": "Hakkımda",
+      "myProjects": "Projelerim",
+      "technicalSkills": "Teknik Beceriler",
+      "professionalStory": "Kariyer Yolculuğum",
+      "contactMe": "İletişim"
+    },
+    "results": {
+      "title": "Önerilen Sonuçlar"
+    },
+    "noResults": {
+      "title": "Sonuç bulunamadı",
+      "description": "Farklı bir anahtar kelime ile aramayı deneyin."
+    },
+    "data": {
+      "about": {
+        "title": "Hakkımda",
+        "content": "Bilgisayar mühendisi ve frontend geliştirici",
+        "keywords": [
+          "hakkımda",
+          "biyografi",
+          "eğitim",
+          "geliştirici",
+          "mühendis",
+          "yazılımcı"
+        ]
+      },
+      "skills": {
+        "title": "Teknik Beceriler",
+        "content": "HTML CSS JavaScript React Bootstrap Python",
+        "keywords": [
+          "programlama",
+          "kodlama",
+          "frontend",
+          "GitHub",
+          "VS Code",
+          "teknoloji",
+          "beceriler"
+        ]
+      },
+      "story": {
+        "title": "Profesyonel Yolculuğum",
+        "content": "Bilgisayar mühendisliği ve web geliştirme yolculuğum",
+        "keywords": ["kariyer", "deneyim", "eğitim", "yolculuk", "iş deneyimi"]
+      },
+      "projects": {
+        "title": "Projelerim",
+        "content": "Duyarlı portföy web siteleri ve React uygulamaları",
+        "keywords": [
+          "portföy",
+          "web sitesi",
+          "tasarım",
+          "responsive",
+          "geliştirme",
+          "proje"
+        ]
+      },
+      "contact": {
+        "title": "İletişim",
+        "content": "İletişim formu, e-posta ve sosyal medya",
+        "keywords": ["e-posta", "email", "mesaj", "iletişim", "sosyal medya"]
+      }
+    }
+  },
+
+  "footer": {
+    "label": "Birlikte Çalışalım",
+    "title": "Aklınızda bir proje mi var?",
+    "description": "Yeni fırsatlara, iş birliklerine ve heyecan verici fikirlere açığım.",
+    "button": "İletişime Geçelim",
+    "copyright": "© 2026 SepidehCode. Tüm hakları saklıdır."
+  },
+  "profile": {}
+}

@@ -1,0 +1,242 @@
+.service-section {
+  padding: 70px 0px 80px;
+}
+
+/* =====================================================
+ SERVICE HEADINGS 
+ ===================================================== */
+.service-heading {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.service-label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #6e6e73;
+  margin-bottom: 8px;
+}
+
+.dark .service-label {
+  color: #a1a1a6;
+}
+
+.service-heading-title {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  color: #1d1d1f;
+}
+
+.dark .service-heading-title {
+  color: #f5f5f7;
+}
+
+.service-text {
+  font-size: 16px;
+  color: #6e6e73;
+  margin-bottom: 20px !important;
+}
+
+.dark .service-text {
+  color: #a1a1a6;
+}
+
+/* =====================================================
+ SERVICE CARD 
+ ===================================================== */
+.service-card {
+  height: 100%;
+  padding: 20px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e5e5e7;
+  border-radius: 18px;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+.dark .service-card {
+  background: #1c1c1e;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  background: #fafafa;
+  transform: translateY(-3px);
+}
+
+.dark .service-card:hover {
+  background: #2c2c2e;
+  transform: translateY(-3px);
+}
+
+.service-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: 700;
+  transition: all 0.35s ease;
+}
+
+.service-card:hover .service-icon {
+  transform: translateY(-3px) scale(1.07);
+}
+
+.frontend-icon {
+  color: #ef4444;
+  background: #fee2e2;
+  font-size: 28px;
+}
+
+.dark .frontend-icon {
+  color: #f28b82;
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.service-card .react-icon {
+  color: #61dafb;
+  background: #e0f2fe;
+  font-size: 32px;
+}
+
+.dark .service-card .react-icon {
+  color: #8bdcf0;
+  background: rgba(97, 218, 251, 0.1);
+  font-size: 32px;
+}
+
+.design-icon {
+  color: #22c55e;
+  background: #dcfce7;
+  font-size: 26px;
+}
+
+.dark .design-icon {
+  color: #86d9a0;
+  background: rgba(34, 197, 94, 0.1);
+  font-size: 26px;
+}
+
+.service-title {
+  margin-bottom: 8px;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 700;
+  color: #1f2a42;
+}
+
+.dark .service-title {
+  color: #f5f5f7;
+}
+
+.service-description {
+  max-width: 310px;
+  margin: 0 auto 12px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #64748b;
+}
+
+.dark .service-description {
+  color: #a1a1a6;
+}
+
+/* ===============================================================
+ TABLET
+ =============================================================== */
+@media (max-width: 991.98px) {
+  .service-section {
+    padding: 60px 5px 80px;
+  }
+
+
+  .service-label {
+    font-size: 13px !important;
+  }
+
+  .service-heading-title {
+    font-size: 24px;
+  }
+
+  .service-text {
+    font-size: 15px !important;
+    margin-bottom: 25px !important;
+  }
+
+  .service-card {
+    padding: 25px;
+  }
+
+  .service-title {
+    font-size: 18px;
+  }
+}
+
+/* ===============================================================
+ MOBILE
+ =============================================================== */
+@media (max-width:  767.98px) {
+  .service-section {
+    padding: 80px 20px 70px !important;
+  }
+
+  .service-label {
+    font-size: 12px !important;
+    letter-spacing: 0.18em;
+  }
+
+  .service-heading-title {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .service-text {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .service-card {
+    padding: 25px 20px;
+  }
+
+  .service-card .service-icon {
+    width: 55px;
+    height: 55px;
+  }
+
+  .service-card .frontend-icon {
+    font-size: 25px;
+  }
+
+  .service-card .react-icon {
+    font-size: 29px;
+  }
+
+  .service-card .design-icon {
+    font-size: 23px;
+  }
+
+  .service-title {
+    font-size: 18px;
+  }
+
+  .service-description {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
+
+
+
+/* ===============================================================
+ SMALL MOBILE
+ =============================================================== */

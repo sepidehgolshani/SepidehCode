@@ -1,0 +1,117 @@
+
+{
+  "heading": {
+    "label": "Sıkça Sorulan Sorular",
+    "title": "Sık Sorulan Sorular",
+    "highlight": "Yanıtlandı",
+    "description": "Çalışma yaklaşımım, becerilerim ve yetkinliklerim hakkında bilmeniz gereken bazı önemli noktalar."
+  },
+  "items": {
+    "1": {
+      "question": "Kimsiniz ve ne iş yapıyorsunuz?",
+      "answer": "Bilgisayar Mühendisliği alanında yüksek lisans ve Bilgi Teknolojileri alanında lisans derecesine sahip bir Frontend Geliştiricisiyim. Modern web teknolojilerini kullanarak duyarlı ve kullanıcı dostu web siteleri geliştirme konusunda uzmanlaşıyorum."
+    },
+    "2": {
+      "question": "Hangi teknolojileri ve programlama dillerini kullanıyorsunuz?",
+      "answer": "Temiz kod ve tutarlı kullanıcı deneyimleri sunan, duyarlı ve etkileşimli web arayüzleri oluşturmak için HTML5, CSS3, Bootstrap, JavaScript ve React kullanıyorum."
+    },
+    "3": {
+      "question": "Hangi projeleri geliştirdiniz?",
+      "answer": "Portföyüm için üç proje geliştirdim. Bunlar arasında güzellik ve kişisel bakım ürünlerine yönelik bir e-ticaret sitesi ile elektronik ürünler, dijital cihazlar ve bilgisayar aksesuarları için geliştirilmiş başka bir e-ticaret sitesi bulunmaktadır. Bu projeler, frontend geliştirme, duyarlı tasarım ve kullanıcı deneyimi ilkeleri konusundaki becerilerimi göstermektedir."
+    },
+    "4": {
+      "question": "Web siteleriniz duyarlı ve mobil cihazlarla uyumlu mu?",
+      "answer": "Evet. Web siteleri, CSS, Bootstrap ve duyarlı tasarım teknikleri kullanılarak cep telefonları, tabletler ve masaüstü bilgisayarlar dahil olmak üzere farklı ekran boyutlarına uyum sağlayacak şekilde tasarlanmaktadır."
+    },
+    "5": {
+      "question": "Web tasarımına ve kullanıcı deneyimine nasıl yaklaşıyorsunuz?",
+      "answer": "Özenle planlanmış sayfa düzenleri, tipografi, boşluk kullanımı, gezinme yapısı ve duyarlı tasarım aracılığıyla sade, anlaşılır ve kullanıcı dostu arayüzler oluşturmaya odaklanıyorum."
+    },
+    "6": {
+      "question": "Bir web sitesini sıfırdan nasıl geliştiriyorsunuz?",
+      "answer": "Süreç, web sitesinin amacını ve yapısını belirlemekle başlar. Ardından arayüz HTML ile oluşturulur, CSS ve Bootstrap ile stillendirilir, JavaScript veya React kullanılarak etkileşimli özellikler uygulanır ve son olarak duyarlılık ile işlevsellik test edilir."
+    },
+    "7": {
+      "question": "Bağımsız mı yoksa bir ekibin parçası olarak mı çalışıyorsunuz?",
+      "answer": "Hem bağımsız çalışma hem de ekip çalışması değerlidir. Etkili görev yönetimi, problem çözme, açık iletişim ve yapıcı geri bildirim, projelerin başarılı sonuçlanmasına katkı sağlar."
+    },
+    "8": {
+      "question": "Kodun temiz ve sürdürülebilir olmasını nasıl sağlıyorsunuz?",
+      "answer": "Anlamlı isimlendirme kuralları, tutarlı kod biçimlendirmesi, düzenli proje yapıları, uygun durumlarda yeniden kullanılabilir bileşenler ve kod tekrarının en aza indirilmesi, temiz ve sürdürülebilir kod yazılmasını destekler."
+    },
+    "9": {
+      "question": "Hangi etkileşimli özellikleri geliştiriyorsunuz?",
+      "answer": "Etkileşimli özellikler arasında gezinme menüleri, butonlar, form doğrulama, dinamik arayüz öğeleri ve kullanılabilirliği artıran JavaScript tabanlı diğer etkileşimler bulunabilir."
+    },
+    "10": {
+      "question": "Kayıt ve iletişim formları işlevsel mi?",
+      "answer": "Frontend formları, kullanıcı girdilerinin işlenmesini, doğrulamayı ve kullanıcı dostu geri bildirimleri içerebilir. Veritabanına kayıt, kimlik doğrulama ve sunucu tarafında form işleme için backend entegrasyonu gereklidir."
+    },
+    "11": {
+      "question": "Backend geliştirme ve veritabanı entegrasyonunu destekliyor musunuz?",
+      "answer": "Öncelikli uzmanlık alanım HTML, CSS, Bootstrap, JavaScript ve React içeren frontend geliştirmedir. Backend geliştirme ve veritabanı entegrasyonu, gelecekte öğrenmeyi ve yetkinliklerimi genişletmeyi hedeflediğim ek alanlardır."
+    },
+    "12": {
+      "question": "Hataları nasıl tespit ediyor ve düzeltiyorsunuz?",
+      "answer": "Hatalar, sorunun kaynağını belirleyerek, ilgili kodu inceleyerek, gerektiğinde tarayıcı geliştirici araçlarını kullanarak, olası çözümleri test ederek ve sonuçları doğrulayarak giderilir."
+    },
+    "13": {
+      "question": "Sürüm kontrolü için Git ve GitHub kullanıyor musunuz?",
+      "answer": "Git ve GitHub; sürüm kontrolünü, kod değişiklik geçmişinin tutulmasını, iş birliğini ve proje yönetimini destekler. Bunların kullanımı, her projenin iş akışına ve gereksinimlerine bağlıdır."
+    },
+    "14": {
+      "question": "Web sitesi performansını ve yüklenme hızını nasıl optimize ediyorsunuz?",
+      "answer": "Performans; görsellerin optimize edilmesi, verimli kod yazılması, gereksiz kaynakların azaltılması ve farklı cihazlarda ve ağ koşullarında daha akıcı bir deneyim sağlayan duyarlı sayfa düzenlerinin kullanılmasıyla iyileştirilebilir."
+    },
+    "15": {
+      "question": "Web sitelerini farklı kullanıcılar için nasıl erişilebilir hale getiriyorsunuz?",
+      "answer": "Erişilebilirlik; semantik HTML, anlamlı etiketler, okunabilir tipografi, yeterli renk kontrastı, mantıklı sayfa yapıları ve klavye ile kolay gezinme sayesinde desteklenir."
+    },
+    "16": {
+      "question": "Web siteleriniz farklı tarayıcılarla uyumlu mu?",
+      "answer": "Tarayıcılar arası uyumluluk, modern web standartlarına uyularak, CSS ve JavaScript davranışları kontrol edilerek ve önemli arayüz öğeleri yaygın kullanılan tarayıcılarda test edilerek desteklenir."
+    },
+    "17": {
+      "question": "Web projelerinde neden Bootstrap kullanıyorsunuz?",
+      "answer": "Bootstrap, tutarlı sayfa düzenlerini verimli bir şekilde oluşturmaya yardımcı olan duyarlı bir ızgara sistemi ve yeniden kullanılabilir arayüz bileşenleri sunar. CSS özelleştirmeleri ise görsel tasarım üzerinde daha fazla kontrol sağlar."
+    },
+    "18": {
+      "question": "React'i ne zaman saf JavaScript'e tercih ediyorsunuz?",
+      "answer": "React, bileşen tabanlı arayüzler ve yeniden kullanılabilir kullanıcı arayüzü öğelerine sahip dinamik uygulamalar için kullanışlıdır. Saf JavaScript ise daha basit etkileşimler ve küçük projeler için genellikle yeterlidir."
+    },
+    "19": {
+      "question": "Temel frontend güvenlik konularını nasıl ele alıyorsunuz?",
+      "answer": "Frontend güvenlik uygulamaları; kullanıcı girdilerinin dikkatli işlenmesini, güvenli olmayan DOM işlemlerinden kaçınılmasını ve istemci tarafı doğrulamanın sınırlarının anlaşılmasını içerir. Kimlik doğrulama, yetkilendirme ve hassas verilerin korunması için uygun backend güvenlik kontrolleri gereklidir."
+    },
+    "20": {
+      "question": "Web sitelerini nasıl yayına alıyorsunuz?",
+      "answer": "Statik web siteleri, GitHub Pages veya Netlify gibi barındırma platformları kullanılarak yayımlanabilir. Uygun dağıtım yöntemi, projenin mimarisine, gereksinimlerine ve barındırma ortamına bağlıdır."
+    },
+    "21": {
+      "question": "Proje takvimlerini ve teslim tarihlerini nasıl yönetiyorsunuz?",
+      "answer": "Proje takvimleri; işleri daha küçük görevlere bölerek, temel özelliklere öncelik vererek, gereken süreyi ve çabayı tahmin ederek, ilerlemeyi takip ederek ve geliştirme sürecinin her aşamasını test ederek yönetilir."
+    },
+    "22": {
+      "question": "Geri bildirimleri ve talep edilen değişiklikleri nasıl ele alıyorsunuz?",
+      "answer": "Geri bildirimler; açık iletişim, gereksinimlerin netleştirilmesi, talep edilen değişikliklerin önceliklendirilmesi ve kullanılabilirlik ile proje hedeflerine dayalı aşamalı iyileştirmeler yoluyla uygulanır."
+    },
+    "23": {
+      "question": "Web geliştirme becerilerinizi nasıl güncel tutuyorsunuz?",
+      "answer": "Sürekli öğrenme; uygulamalı projeler, teknik dokümantasyonun incelenmesi, modern web teknolojilerinin araştırılması ve JavaScript, React ile duyarlı tasarım konularında düzenli pratik yapılmasıyla desteklenir."
+    },
+    "24": {
+      "question": "Potansiyel müşteriler veya işverenler sizinle nasıl iletişime geçebilir?",
+      "answer": "İş fırsatları, iş birlikleri veya proje talepleri için lütfen bu portföy web sitesindeki iletişim formunu ya da iletişim bilgilerini kullanın."
+    }
+  },
+  "pagination": {
+    "previous": "Önceki",
+    "next": "Sonraki"
+  },
+  "cover": {
+    "title": "Hâlâ",
+    "highlight": "Sorularınız mı Var?",
+    "description": "Aradığınız bilgiyi sıkça sorulan sorular bölümünde bulamadıysanız size yardımcı olmak için buradayım. Ek sorularınız veya talepleriniz için benimle iletişime geçebilirsiniz. Size yardımcı olmaktan memnuniyet duyarım.",
+    "button": "Soru Sor"
+  }
+}

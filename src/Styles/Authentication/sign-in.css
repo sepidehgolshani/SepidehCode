@@ -1,0 +1,354 @@
+/* ------------------------------------------------------------------------
+   SIGN IN
+------------------------------------------------------------------------ */
+.login-cover {
+  min-height: 100vh;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.signIn-section {
+  padding: 30px 0px 40px;
+  position: relative;
+  z-index: 1;
+}
+/* ------------------------------------------------------------------------
+   LEFT SIDE
+------------------------------------------------------------------------ */
+.signIn-left-content {
+  position: relative;
+  align-self: center;
+}
+
+.signIn-developer-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #7045a5;
+  margin-bottom: 8px;
+}
+
+.signIn-developer-title {
+  font-size: clamp(2.5rem, 3.2vw, 3rem);
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.signIn-developer-title span {
+  color: #452477;
+}
+
+.signIn-developer-text {
+  display: block;
+  color: #5e5b5b;
+  font-size: 16px;
+  max-width: 430px;
+  padding-right: 20px;
+  margin-bottom: 0;
+}
+
+.dark .signIn-developer-text {
+  color: #71717a !important;
+}
+
+.signIn-developer-image {
+  width: 100%;
+  max-width: 430px;
+  height: auto;
+  margin: 30px auto 10px;
+}
+
+/* ------------------------------------------------------------------------
+   RIGHT SIDE
+------------------------------------------------------------------------ */
+.signIn-right-content {
+  padding: 0px 20px;
+  display: flex;
+  max-width: 560px;
+  align-self: center;
+  margin: 0 auto;
+}
+
+.signIn-card {
+  width: 100%;
+  padding: 36px;
+  border-radius: 24px;
+  background: #fafafa !important;
+  border: 1px solid #e5e5e7;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
+}
+
+.dark .signIn-card {
+  border: 1px solid #303036 !important;
+  background: #0f1214 !important;
+  box-shadow: 0px 20px 55px rgba(0, 0, 0, 0.3) !important;
+}
+
+.signIn-card .signIn-title {
+  font-weight: 600;
+  font-size: 30px;
+  letter-spacing: -0.22px;
+  color: #25203b;
+  margin-bottom: 8px;
+}
+
+.dark .signIn-card .signIn-title {
+  color: #f5f5f5;
+}
+
+.signIn-card .signIn-text {
+  color: #777184;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.dark .signIn-card .signIn-text {
+  color: #d1d5db;
+}
+
+.signIn-section  .custom-input:focus,
+.signIn-section  .custom-select:focus {
+  border-color: #b4a7f5 !important;
+  box-shadow: 0 0 0 3px rgba(180, 167, 245, 0.15) !important;
+}
+
+.signIn-card .custom-input::placeholder {
+  color: #8e8e8e;
+}
+
+.login-btn {
+  color: #ffffff;
+  margin: 16px 0px 16px !important;
+  background: linear-gradient(110deg, #452477 0%, #7045a5 100%);
+  border: none;
+}
+
+.login-btn:hover {
+  color: #ffffff;
+  background: linear-gradient(110deg, #382060 0%, #5b378b 100%);
+  box-shadow: 0 4px 14px rgba(69, 36, 119, 0.22);
+}
+
+.login-btn:focus {
+  color: #fff !important;
+}
+
+/******** FORGET PASSWORD BUTTON ********/
+.signIn-section .forget-pass-btn {
+  border: none;
+  margin: 0px 0px 16px !important;
+}
+
+.dark .signIn-section .forget-pass-btn {
+  color: #ffffff;
+}
+
+.signIn-section .forget-pass-btn:hover {
+  background-color: #e8e8ed;
+}
+
+.dark .signIn-section .forget-pass-btn:hover {
+  background-color: #2a2a2a;
+}
+
+/******** NEW ACCOUNT BUTTON ********/
+.signIn-section .new-acc-btn {
+  border: 1px solid #333 !important;
+}
+
+.dark .signIn-section .new-acc-btn {
+  border: 1px solid #ffffff !important;
+  color: #ffffff;
+}
+
+.signIn-section .new-acc-btn:hover {
+  background-color: #eaeaeb;
+  color: #333;
+}
+
+.signIn-section .new-acc-btn:active {
+  background-color: transparent;
+  color: #333 !important;
+  border-color: #333 !important;
+}
+
+.dark .signIn-section .new-acc-btn:active {
+  background-color: #eaeaeb;
+  color: #333;
+}
+
+/* =========================================================
+   TABLET - SIGN IN 
+========================================================= */
+@media (max-width: 991.98px) {
+  .signIn-section {
+    padding: 48px 0;
+  }
+
+  .signIn-left-content {
+    margin-top: 70px;
+    text-align: center;
+  }
+
+  .signIn-developer-title {
+    font-size: clamp(2.2rem, 5vw, 2.8rem);
+  }
+
+  .signIn-developer-text {
+    margin: 0 auto;
+  }
+
+  .signIn-developer-image {
+    display: block;
+    max-width: 450px;
+    margin: 20px auto 0;
+  }
+
+  .signIn-right-content {
+    width: 100%;
+    max-width: 500px;
+    padding: 18px 16px;
+    margin: 0 auto;
+  }
+
+  .signIn-card {
+    padding: 32px;
+  }
+}
+
+/* =========================================================
+   MOBILE - SIGN IN 
+========================================================= */
+@media (max-width: 575.98px) {
+  .login-cover {
+    min-height: 100vh;
+    background-position: center top;
+  }
+
+  .signIn-section {
+    padding: 30px 0px 50px !important;
+  }
+
+  .signIn-left-content {
+    margin-top: 40px;
+    text-align: center;
+  }
+
+  .signIn-developer-label {
+    font-size: 10px;
+    letter-spacing: 0.16em;
+  }
+
+  .signIn-developer-title {
+    font-size: clamp(1.9rem, 7vw, 2.3rem);
+    line-height: 1.2;
+  }
+
+  .signIn-developer-text {
+    max-width: 360px;
+    padding: 0 8px;
+    margin: 0 auto;
+    font-size: 14px;
+  }
+
+  .signIn-developer-image {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    margin: 20px auto 0;
+  }
+
+  .signIn-right-content {
+    width: 100%;
+    max-width: 440px;
+    padding: 0 20px;
+    margin: 20px auto;
+  }
+
+  .signIn-card {
+    padding: 24px 20px;
+    border-radius: 20px;
+  }
+
+  .signIn-card .signIn-title {
+    font-size: 26px;
+  }
+
+  .signIn-card .signIn-text {
+    font-size: 14px;
+  }
+
+  .login-btn,
+  .signIn-section .forget-pass-btn,
+  .signIn-section .new-acc-btn {
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE - SIGN IN 
+========================================================= */
+@media (max-width: 359.98px) {
+  .signIn-section {
+    padding-top: 16px;
+  }
+
+  .signIn-card {
+    padding: 20px 16px;
+  }
+
+  .signIn-card .signIn-title {
+    font-size: 23px;
+  }
+
+  .signIn-developer-title {
+    font-size: 1.8rem;
+  }
+}
+
+/* Let the card grow when validation errors appear */
+.signIn-right-content.has-error,
+.signIn-right-content.no-error {
+  max-height: none !important;
+}
+
+/* ==========================================
+   PERSIAN - SIGN IN
+   ========================================== */
+@media (min-width: 992px) {
+  html[lang="fa"] .signIn-section .signIn-left-content {
+    order: 2 !important;
+  }
+
+  html[lang="fa"] .signIn-section .signIn-right-content {
+    order: 1 !important;
+  }
+}
+
+html[lang="fa"] .signIn-left-content {
+  direction: rtl;
+  text-align: right;
+}
+
+html[lang="fa"] .signIn-developer-text {
+  direction: rtl;
+  text-align: right;
+  padding-right: 0;
+  padding-left: 20px;
+}
+
+@media (max-width: 991.98px) {
+  html[lang="fa"] .signIn-left-content {
+    text-align: center;
+  }
+
+  html[lang="fa"] .signIn-developer-text {
+    padding: 0;
+    text-align: center;
+  }
+}

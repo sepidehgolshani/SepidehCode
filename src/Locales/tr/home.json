@@ -1,0 +1,82 @@
+{
+  "carousel": {
+    "slide1": {
+      "label": "WEB GELİŞTİRME",
+      "title": "Fikirleri",
+      "highlight": "Güçlü Web Sitelerine Dönüştürmek",
+      "description": "Açıklık ve amaç doğrultusunda oluşturulmuş modern, duyarlı ve yüksek performanslı dijital deneyimler.",
+      "button": "Projeleri Görüntüle"
+    },
+    "slide2": {
+      "label": "TEMEL VE TASARIM",
+      "description": "Her ekran boyutunda tutarlı deneyimler sunmak için temiz yapı, duyarlı düzenler ve özenli stil tasarımı."
+    },
+    "slide3": {
+      "label": "ETKİLEŞİM VE MANTIK",
+      "description": "Arayüzlere hayat veren dinamik işlevsellik, akıcı etkileşimler ve pratik çözümler."
+    },
+    "slide4": {
+      "label": "MODERN GELİŞTİRME",
+      "description": "Modern web uygulamaları için yeniden kullanılabilir bileşenler, ölçeklenebilir arayüzler ve verimli çözümler.",
+      "button": "Daha Fazla Keşfet"
+    },
+    "slide5": {
+      "label": "SÜREKLİ GELİŞİM",
+      "learn": "Öğren",
+      "build": "Geliştir",
+      "grow": "Büyü",
+      "description": "Daha iyi dijital deneyimlere ulaşmak için sürekli öğrenme, özenli geliştirme ve istikrarlı ilerleme."
+    }
+  },
+
+  "services": {
+    "heading": {
+      "label": "Front-End Geliştirme",
+      "title": "Modern, duyarlı ve bakımı kolay web deneyimleri.",
+      "description": "Temiz, işlevsel ve görsel açıdan etkileyici web siteleri."
+    },
+    "items": {
+      "frontend": {
+        "title": "Front-End Geliştirme",
+        "description": "HTML, CSS ve JavaScript kullanılarak oluşturulan temiz, semantik ve bakımı kolay web siteleri."
+      },
+      "react": {
+        "title": "React Geliştirme",
+        "description": "Yeniden kullanılabilir ve bakımı kolay bileşenlerle geliştirilen modern ve ölçeklenebilir React uygulamaları."
+      },
+      "responsiveDesign": {
+        "title": "Duyarlı Web Tasarımı",
+        "description": "Masaüstü, tablet ve mobil cihazlarda harika görünen modern ve kullanıcı dostu arayüzler."
+      }
+    }
+  },
+
+  "techStack": {
+    "label": "TEKNOLOJİ YIĞINI",
+    "title": "Teknolojiler ve Araçlar",
+    "description": "Web geliştirme için modern araçlar ve teknolojiler."
+  },
+
+  "projects": {
+    "heading": {
+      "label": "PORTFÖY",
+      "title": "Öne Çıkan Projeler",
+      "description": "Modern web teknolojileri kullanılarak geliştirilmiş projelerden bir seçki."
+    },
+    "viewOnGithub": "GitHub'da Görüntüle",
+    "items": {
+      "beautyStore": {
+        "title": "Güzellik ve Cilt Bakım Mağazası",
+        "description": "Güzellik ve cilt bakım ürünlerini keşfetmek ve satın almak için geliştirilmiş, sorunsuz bir alışveriş deneyimi sunan modern bir e-ticaret web sitesi."
+      },
+      "electronicsStore": {
+        "title": "Elektronik E-Ticaret Platformu",
+        "description": "Dijital ve elektronik ürünler için geliştirilmiş, ürünleri inceleme imkânı ve akıcı bir alışveriş deneyimi sunan duyarlı bir çevrimiçi mağaza."
+      },
+      "portfolio": {
+        "title": "Kişisel Geliştirici Portföyü",
+        "description": "Geliştiricinin becerilerini ve deneyimlerini sergileyen, çoklu dil desteği, açık/koyu tema ve etkileşimli kullanıcı arayüzü bileşenleri içeren modern bir portföy web sitesi."
+      }
+    }
+  }
+}

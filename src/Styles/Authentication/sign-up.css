@@ -1,0 +1,477 @@
+/* ------------------------------------------------------------------------
+   SIGN UP
+------------------------------------------------------------------------ */
+.signup-section {
+  padding: 0px 0px 0px;
+}
+
+/*===========================================================
+ LEFT SIDE SIGNUP HEADER 
+ ========================================================= */
+.signup-cover-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.signup-cover {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right bottom;
+}
+
+.signup-cover-heading {
+  position: absolute;
+  top: 44px;
+  left: 44px;
+  z-index: 2;
+}
+
+.signup-cover-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #61ddf5;
+  margin-bottom: 8px;
+}
+
+.dark .signup-cover-label {
+  color: #7cb8ff;
+}
+
+.signup-cover-title {
+  font-size: clamp(2.3rem, 3vw, 3rem);
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  margin-bottom: 8px;
+  font-weight: 600;
+  max-width: 400px;
+  color: #f5faff;
+}
+
+.signup-cover-title span {
+  color: #8be9ff;
+}
+
+.signup-cover-text {
+  display: block;
+  color: #d6e4f7;
+  font-size: 16px;
+  max-width: 470px;
+  margin-bottom: 30px;
+}
+
+.signup-feature-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+  max-width: 420px;
+}
+
+.signup-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #ffffff;
+}
+
+.signup-feature-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.19);
+  color: #ffffff;
+  font-size: 27px;
+  transition: all 0.3s ease;
+}
+
+.signup-feature-item:hover .signup-feature-icon {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.signup-feature-content h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 4px;
+  color: #ffffff;
+}
+
+.signup-feature-content p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.signup-section .custom-input:focus,
+.signup-section .custom-select:focus {
+  border-color: #0071e3 !important;
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.15) !important;
+}
+
+/*===========================================================
+ RIGHT SIDE SIGN UP
+ ========================================================= */
+.signup-form-wrapper {
+  width: 100%;
+  max-width: 560px;
+  min-width: 0;
+  padding: 30px 30px 50px;
+  margin: 0 auto;
+}
+
+.signup-form-title {
+  font-weight: 600;
+  font-size: 30px;
+  letter-spacing: -0.22px;
+  color: #25203b;
+  margin-bottom: 8px;
+  margin-top: 5px;
+}
+
+.dark .signup-form-title {
+  color: #f5f5f5;
+}
+
+.signup-form-text {
+  color: #777184;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.dark .signup-form-text {
+  color: #d1d5db;
+}
+
+.signup-form-wrapper .custom-input::placeholder {
+  color: #8e8e8e;
+}
+
+/******** BUTTONs ********/
+.signup-btn {
+  background: linear-gradient(110deg, #18365b 0%, #294d75 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  margin: 16px 0px;
+}
+
+.signup-btn:hover {
+  color: #ffffff;
+  background: linear-gradient(110deg, #122a47 0%, #203f62 100%);
+  box-shadow: 0 8px 20px rgba(22, 119, 255, 0.25);
+}
+
+.signup-btn:active {
+  color: #ffffff !important;
+}
+
+.dark .signup-btn {
+  background: linear-gradient(110deg, #315780 0%, #426b96 100%);
+  color: #ffffff;
+}
+
+.dark .signup-btn:hover {
+  color: #ffffff;
+  background: linear-gradient(110deg, #3b6692 0%, #507eab 100%);
+  box-shadow: 0 8px 20px rgba(49, 87, 128, 0.1);
+}
+
+/* =========================================================
+   TABELT
+========================================================= */
+@media (max-width: 991.98px) {
+  .signup-form-wrapper {
+    padding: 20px 0 70px !important;
+    max-width: 480px;
+  }
+
+  .signup-cover-wrapper img {
+    width: 100%;
+    height: 700px;
+    padding-right: 0px;
+    object-fit: cover;
+  }
+
+  .signup-cover-heading {
+    padding: 70px 70px 0px;
+    inset: 0;
+  }
+
+  .signup-cover-label {
+    text-align: center;
+    color: #eaeaeb;
+  }
+
+  .signup-cover-title {
+    font-size: clamp(2rem, 4.5vw, 2.7rem);
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .signup-cover-title span {
+    color: #81d2fa;
+  }
+
+  .signup-cover-text {
+    max-width: 100%;
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .signup-feature-list {
+    gap: 16px;
+    margin-top: 24px;
+    max-width: 100%;
+  }
+
+  .signup-feature-item {
+    gap: 14px;
+  }
+
+  .signup-feature-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 23px;
+  }
+
+  .signup-feature-content h3 {
+    font-size: 18px;
+  }
+
+  .signup-feature-content p {
+    font-size: 14px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+@media (max-width: 575.98px) {
+  .signup-section {
+    padding: 20px 0px 0px !important;
+  }
+
+  .signup-form-wrapper {
+    width: 100%;
+    min-width: 0;
+    padding: 20px 30px 60px !important;
+    margin: 0 auto;
+  }
+
+  .signup-form-title {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .signup-form-text {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .signup-form-wrapper .custom-input,
+  .signup-form-wrapper .custom-select {
+    font-size: 14px !important;
+  }
+
+  .signup-btn {
+    width: 100%;
+    margin: 12px 0 !important;
+  }
+
+  /* Promotional image panel */
+  .signup-cover {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    object-position: right end !important;
+  }
+
+  .signup-cover-heading {
+    padding: 60px 30px 0px;
+    inset: 0;
+  }
+
+  .signup-cover-label {
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-align: center;
+  }
+
+  .signup-cover-title {
+    max-width: 100%;
+    font-size: clamp(1.8rem, 7vw, 2.3rem);
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  .signup-cover-text {
+    max-width: 100%;
+    padding-right: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .signup-feature-list {
+    gap: 14px;
+    max-width: 100%;
+  }
+
+  .signup-feature-item {
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .signup-feature-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 21px;
+  }
+
+  .signup-feature-content {
+    min-width: 0;
+  }
+
+  .signup-feature-content h3 {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .signup-feature-content p {
+    font-size: 13px;
+    line-height: 1.2;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+@media (max-width: 359.98px) {
+  .signup-form-wrapper {
+    padding: 0px 18px 60px !important;
+  }
+
+  .signup-form-title {
+    font-size: 23px;
+  }
+
+  .signup-cover-heading {
+    padding: 60px 18px 0px;
+    inset: 0;
+  }
+  .signup-cover-title {
+    font-size: 1.8rem;
+  }
+
+  .signup-feature-list {
+    gap: 12px;
+  }
+
+  .signup-feature-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 19px;
+  }
+}
+
+/* ==========================================
+   PERSIAN - SIGN UP
+========================================== */
+@media (min-width: 992px) {
+  html[lang="fa"] .signup-section > .container-fluid > .row > .order-lg-1 {
+    order: 2 !important;
+  }
+
+  html[lang="fa"] .signup-section > .container-fluid > .row > .order-lg-2 {
+    order: 1 !important;
+  }
+}
+
+html[lang="fa"] .signup-cover-heading {
+  direction: rtl;
+  text-align: right;
+  left: auto;
+  right: 40px;
+}
+
+html[lang="fa"] .signup-cover-title,
+html[lang="fa"] .signup-cover-label,
+html[lang="fa"] .signup-cover-text {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Features */
+html[lang="fa"] .signup-feature-list {
+  direction: rtl;
+}
+
+html[lang="fa"] .signup-feature-item {
+  direction: rtl;
+  flex-direction: row;
+}
+
+html[lang="fa"] .signup-feature-content {
+  direction: rtl;
+  text-align: right;
+}
+
+/* ==========================================
+   SIGN UP FORM
+========================================== */
+html[lang="fa"] .signup-form-wrapper {
+  direction: rtl;
+  text-align: right;
+}
+
+html[lang="fa"] .signup-form-title,
+html[lang="fa"] .signup-form-text {
+  direction: rtl;
+  text-align: right;
+}
+
+html[lang="fa"] .signup-form-wrapper .text-success {
+  direction: rtl;
+  text-align: right;
+}
+
+@media (max-width: 991.98px) {
+  html[lang="fa"] .signup-cover-heading {
+    inset: 0;
+    padding: 70px 70px 0;
+  }
+
+  html[lang="fa"] .signup-cover-label,
+  html[lang="fa"] .signup-cover-title,
+  html[lang="fa"] .signup-cover-text {
+    text-align: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  html[lang="fa"] .signup-cover-heading {
+    inset: 0;
+    padding: 60px 30px 0;
+  }
+}
+
+@media (max-width: 359.98px) {
+  html[lang="fa"] .signup-cover-heading {
+    padding: 60px 18px 0;
+  }
+}
+
+html[lang="fa"] .signup-cover {
+  transform: scaleX(-1);
+}

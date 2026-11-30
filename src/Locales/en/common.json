@@ -1,0 +1,99 @@
+{
+  "navbar": {
+    "links": {
+      "home": "Home",
+      "about": "About",
+      "contact": "Contact",
+      "faqs": "FAQs",
+      "ai": "AI"
+    },
+    "mobile": {
+      "guestMessage": "Join the SepidehCode community for the latest insights, coding tutorials, and updates. Explore new ideas, improve your skills, and grow as a developer.",
+      "joinUs": "Join us",
+      "signIn": "Sign in",
+      "memberMessage": "Thank you for being part of the SepidehCode community.",
+      "memberMessageSecond": "Stay connected for new insights, tutorials, and exciting updates to support your coding journey.",
+      "loggingOut": "Logging out...",
+      "logout": "Logout"
+    },
+    "theme": {
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "accessibility": {
+      "closeMenu": "Close menu",
+      "search": "Search",
+      "profile": "Profile",
+      "chooseLanguage": "Choose language",
+      "chooseTheme": "Choose color theme",
+      "toggleMenu": "Toggle menu"
+    }
+  },
+
+  "search": {
+    "placeholder": "Search",
+    "quickLinks": {
+      "title": "Quick Links",
+      "aboutMe": "About Me",
+      "myProjects": "My Projects",
+      "technicalSkills": "Technical Skills",
+      "professionalStory": "Professional Story",
+      "contactMe": "Contact Me"
+    },
+    "results": {
+      "title": "Suggested Results"
+    },
+    "noResults": {
+      "title": "No results found",
+      "description": "Try searching for another keyword."
+    },
+    "data": {
+      "about": {
+        "title": "About Me",
+        "content": "Computer engineer and frontend developer",
+        "keywords": ["about", "biography", "education", "developer", "engineer"]
+      },
+      "skills": {
+        "title": "Technical Skills",
+        "content": "HTML CSS JavaScript React Bootstrap Python",
+        "keywords": [
+          "programming",
+          "coding",
+          "frontend",
+          "GitHub",
+          "VS Code",
+          "technology"
+        ]
+      },
+      "story": {
+        "title": "Professional Story",
+        "content": "My journey in computer engineering and web development",
+        "keywords": ["career", "experience", "education", "journey"]
+      },
+      "projects": {
+        "title": "My Projects",
+        "content": "Responsive portfolio websites and React applications",
+        "keywords": [
+          "portfolio",
+          "website",
+          "design",
+          "responsive",
+          "development"
+        ]
+      },
+      "contact": {
+        "title": "Contact Me",
+        "content": "Contact form email and social media",
+        "keywords": ["email", "message", "contact", "social media"]
+      }
+    }
+  },
+
+  "footer": {
+    "label": "Lets work Together",
+    "title": "Have a project in mind?",
+    "description": "Open to a new opportunities, collaborations, and exciting ideas.",
+    "button": "Let`s Connect",
+    "copyright": "© 2026 SepidehCode. All rights reserved."
+  }
+}

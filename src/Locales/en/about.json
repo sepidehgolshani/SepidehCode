@@ -1,0 +1,74 @@
+{
+  "header": {
+    "label": "ABOUT ME",
+    "title": {
+      "firstLine": "A bit about",
+      "secondLine": "myself"
+    },
+    "description": "I’m Sepideh, a Computer Engineer with a strong interest in modern web development. I enjoy building clean, responsive, and user-friendly websites where thoughtful design meets functionality. I’m currently focused on Front-End Development and continuously expanding my skills through hands-on projects and new technologies."
+  },
+
+  "professionalStory": {
+    "label": "MY STORY",
+    "title": {
+      "firstLine": "From Engineering",
+      "secondLine": "to Front-End Development"
+    },
+    "description": "My background began with a Bachelor’s degree in Information Technology, followed by a Master’s degree in Computer Engineering. Throughout my learning journey, I explored different areas of technology, including networking, MCITP, Android, and application development. Today, my focus is on Front-End Development. I work with HTML, CSS, JavaScript, Bootstrap, and React to create responsive and engaging web interfaces. I’m particularly interested in turning ideas and designs into functional websites and continuously improving my skills through real-world projects."
+  },
+
+  "careerJourney": {
+    "label": "MY JOURNEY",
+    "presentYear": "2025 - Present",
+    "items": {
+      "informationTechnology": {
+        "title": "Information Technology",
+        "description": "Completed my bachelor's degree in Information Technology."
+      },
+      "networking": {
+        "title": "Networking & MCITP",
+        "description": "Completed professional training in networking and MCITP at Samatec Institute."
+      },
+      "computerEngineering": {
+        "title": "Computer Engineering",
+        "description": "Completed my master's degree in Computer Engineering at EMU, with a focus on networking and a thesis in the field."
+      },
+      "androidDevelopment": {
+        "title": "Android & Application Development",
+        "description": "Studied Android and Java programming and application development."
+      },
+      "webDevelopment": {
+        "title": "Programming & Web Development",
+        "description": "Expanded my programming skills through Python, Java, JavaScript, HTML, CSS, Bootstrap, and React."
+      },
+      "frontEndDevelopment": {
+        "title": "Front-End Development",
+        "description": "Building real-world web projects with React and continuously growing as a Front-End Developer."
+      }
+    },
+    "myJourney": "MY JOURNEY"
+  },
+
+  "careerApproach": {
+    "label": "HOW I WORK",
+    "title": "My Approach",
+    "approaches": {
+      "cleanCode": {
+        "title": "Clean Code",
+        "description": "I believe good code should be clean, organized, and easy to understand. I focus on writing maintainable code that keeps projects reliable and easier to improve over time."
+      },
+      "userFocused": {
+        "title": "User-Focused",
+        "description": "Every website should feel natural and easy to use. I focus on creating responsive, intuitive interfaces that put the user at the center of the experience."
+      },
+      "detailOriented": {
+        "title": "Detail-Oriented",
+        "description": "Small details can make a big difference. I pay attention to layout, spacing, typography, responsiveness, and interactions to create polished and consistent digital experiences."
+      },
+      "continuousLearning": {
+        "title": "Continuous Learning",
+        "description": "I’m always looking for opportunities to learn, experiment, and improve. Exploring new technologies and applying what I learn to real projects helps me continuously grow as a developer."
+      }
+    }
+  }
+}

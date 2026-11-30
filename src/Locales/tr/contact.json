@@ -1,0 +1,74 @@
+{
+  "header": {
+    "label": "HAYDİ İLETİŞİME GEÇELİM",
+    "title": "Benimle",
+    "highlight": "İletişime Geçin",
+    "description": "Bir sorunuz veya proje fikriniz mi var? Sizden haber almak beni mutlu eder. İletişim formunu veya aşağıdaki iletişim kanallarından herhangi birini kullanarak benimle iletişime geçebilirsiniz."
+  },
+
+  "form": {
+    "heading": {
+      "title": "Mesaj Gönderin",
+      "description": "Aşağıdaki formu doldurun, size mümkün olan en kısa sürede geri dönüş yapacağım."
+    },
+    "fields": {
+      "name": "Adınız *",
+      "email": "E-posta Adresiniz *",
+      "subject": "Konu *",
+      "message": "Mesajınız *"
+    },
+    "validation": {
+      "nameRequired": "Adınızı girmeniz gereklidir",
+      "emailRequired": "E-posta adresinizi girmeniz gereklidir",
+      "emailInvalid": "Lütfen geçerli bir e-posta adresi girin.",
+      "subjectRequired": "Konu girmeniz gereklidir",
+      "messageRequired": "Mesaj alanı boş"
+    },
+    "success": {
+      "title": "Mesaj gönderildi!",
+      "description": "Mesajınız başarıyla gönderildi."
+    },
+    "submit": {
+      "sending": "Gönderiliyor ...",
+      "send": "Mesaj Gönder"
+    },
+    "contactInfo": {
+      "title": "İletişim Bilgileri",
+      "description": "Bu iletişim kanalı üzerinden de bana ulaşabilirsiniz.",
+      "email": "E-posta",
+      "location": "Konum",
+      "locationValue": "İstanbul, Türkiye"
+    },
+    "availability": {
+      "title": "Şu anda müsaitim",
+      "description": "Yeni fırsatlara ve heyecan verici projelere açığım."
+    }
+  },
+
+  "contactFAQs": {
+    "heading": {
+      "title": "Sıkça Sorulan Sorular",
+      "description": "Sık sorulan sorulara kısa yanıtlar",
+      "button": "Tüm SSS'leri Görüntüle"
+    },
+    "items": {
+      "projects": {
+        "question": "Hangi tür projelerde iş birliği yapılabilir?",
+        "answer": "Frontend geliştirme, duyarlı web siteleri, modern kullanıcı arayüzleri ve web uygulamaları içeren projeler memnuniyetle karşılanmaktadır."
+      },
+      "technologies": {
+        "question": "Hangi teknolojiler kullanılıyor?",
+        "answer": "Projeler ağırlıklı olarak HTML, CSS, JavaScript, Bootstrap ve React kullanılarak geliştirilir. Duyarlı ve kullanıcı dostu deneyimler oluşturmaya odaklanılır."
+      },
+      "contact": {
+        "question": "Bir proje veya iş birliği nasıl görüşülebilir?",
+        "answer": "Proje gereksinimlerinizi, fikirlerinizi veya iş birliği fırsatlarını paylaşmak için iletişim formunu ya da mevcut iletişim bilgilerini kullanabilirsiniz."
+      }
+    },
+    "cta": {
+      "title": "Birlikte Harika",
+      "highlight": "Şeyler Yaratalım!",
+      "description": "Yeni projeler, iş birlikleri ve yaratıcı fırsatlar memnuniyetle karşılanmaktadır. Aklınızda bir proje varsa veya bir iş birliği olasılığını değerlendiriyorsanız, fikirlerinizi görüşmek ve olasılıkları keşfetmek için benimle iletişime geçebilirsiniz."
+    }
+  }
+}

@@ -1,0 +1,233 @@
+.techStack-section {
+  padding: 80px 0px;
+  background: #f5f5f7;
+}
+
+.dark .techStack-section {
+  background: #0b0b0d;
+}
+
+/* ========================================= 
+TECHSTACK HEADING
+==========================================*/
+.tech-stack-heading {
+  text-align: center;
+  margin: 0 auto;
+  max-width: 800px;
+}
+
+.tech-stack-label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #6e6e73;
+  margin-bottom: 8px;
+}
+
+.dark .tech-stack-label {
+  color: #a1a1a6;
+}
+
+.tech-stack-title {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  color: #1d1d1f;
+}
+
+.dark .tech-stack-title {
+  color: #f5f5f7;
+}
+
+.tech-stack-text {
+  font-size: 16px;
+  color: #6e6e73;
+  margin-bottom: 20px !important;
+}
+
+.dark .tech-stack-text {
+  color: #a1a1a6;
+}
+
+/* ========================================= 
+TECHSTACK TECHNOLOGY
+==========================================*/
+.technology-card {
+  width: 100px;
+  min-height: 88px;
+  padding: 14px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid #e5e5e7;
+  border-radius: 10px;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+.dark .technology-card {
+  background: #1c1c1e;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+.technology-card:hover {
+  background: #fafafa;
+  border-color: #d2d2d7;
+  box-shadow: none;
+  transform: none;
+}
+
+.dark .technology-card:hover {
+  background: #242426;
+  border-color: rgba(255, 255, 255, 0.1);
+  transform: none;
+}
+
+.technology-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 38px;
+  font-size: 36px;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.technology-card:hover .technology-icon {
+  transform: scale(1.07);
+}
+
+.html-icon {
+  color: #e34f26;
+}
+
+.css-icon {
+  color: #1572b6;
+}
+
+.js-icon {
+  color: #f7df1e;
+}
+
+.react-icon {
+  color: #61dafb;
+}
+
+.bootstrap-icon {
+  color: #7952b3;
+}
+
+.python-icon {
+  color: #3776ab;
+}
+
+.github-icon {
+  color: #181717;
+}
+
+.vscode-icon {
+  color: #007acc;
+}
+
+.technology-name {
+  font-size: 12px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: #1e293b;
+  text-align: center;
+}
+
+.dark .technology-name {
+  color: #d1d8e0;
+}
+
+/* ==================================================================== 
+TABLET 
+==================================================================== */
+@media (max-width: 991.98px) {
+  .techStack-section {
+    padding: 70px 0;
+  }
+
+  .tech-stack-heading {
+    max-width: 600px;
+  }
+
+  .tech-stack-label {
+    font-size: 12.99px !important;
+  }
+
+  .tech-stack-title {
+    font-size: 22px;
+  }
+
+  .tech-stack-text {
+    font-size: 15px;
+    margin-bottom: 25px !important;
+  }
+
+  .technology-card {
+    width: 95px;
+    min-height: 85px;
+    padding: 12px 8px;
+  }
+
+  .technology-icon {
+    height: 36px;
+    font-size: 30px;
+  }
+
+  .technology-name {
+    font-size: 12.5px;
+  }
+}
+
+/* ==================================================================== 
+MOBILE 
+==================================================================== */
+@media (max-width: 575.98px) {
+  .techStack-section {
+    padding: 60px 15px;
+  }
+
+  .tech-stack-heading {
+    padding: 0 15px;
+  }
+
+  .tech-stack-label {
+    font-size: 12px !important;
+    letter-spacing: 0.18em;
+  }
+
+  .tech-stack-title {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .tech-stack-text {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .technology-card {
+    width: 85px;
+    min-height: 80px;
+    padding: 10px 6px;
+    gap: 6px;
+  }
+
+  .technology-icon {
+    height: 32px;
+    font-size: 30px;
+  }
+
+  .technology-name {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,579 @@
+#homeCarousel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  /* background-color: red; */
+  background-color: #ffffff;
+}
+
+.dark #homeCarousel {
+  background-color: #000000 !important;
+}
+
+/* =====================================
+INDICATORS 
+===================================== */
+#homeCarousel .carousel-indicators {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 5;
+  right: 0;
+  left: 0;
+  gap: 9px;
+  margin: 0;
+  bottom: 28px;
+}
+
+#homeCarousel .carousel-indicators button {
+  flex: 0 0 16px;
+  width: 16px !important;
+  height: 16px !important;
+  margin: 0 !important;
+  padding: 0;
+  border: 0;
+  background-color: #b0b0b0 !important;
+  border-radius: 50%;
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
+
+#homeCarousel .carousel-indicators button.active {
+  background-color: #888 !important;
+  opacity: 1;
+}
+
+.dark #homeCarousel .carousel-indicators button {
+  background-color: #5c6268 !important;
+}
+
+.dark #homeCarousel .carousel-indicators button.active {
+  background-color: #d99aa5 !important;
+  opacity: 1;
+}
+
+/* =====================================
+CAROUSEL ITEM
+===================================== */
+#homeCarousel .carousel-item {
+  position: relative;
+  overflow: hidden;
+}
+
+/* 50% TEXT - 50% IMAGE */
+#homeCarousel .carousel-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  direction: ltr;
+  min-height: 480px;
+  padding-inline: 60px;
+}
+
+/* IMAGE */
+#homeCarousel .carousel-image-wrapper {
+  width: 100%;
+  min-width: 0;
+}
+
+#homeCarousel .carousel-item img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* HEADING */
+#homeCarousel .carousel-heading {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start; /* Aligns content to the top of the flex container */
+  align-self: start; /* Aligns the heading to the top of the grid cell */
+  font-weight: 700;
+  padding-block-start: clamp(
+    60px,
+    8vw,
+    120px
+  ); /* Sets a responsive top spacing  clamp(minimum, preferred, maximum) */
+  padding-inline-start: clamp(
+    20px,
+    3vw,
+    50px
+  ); /* Sets responsive spacing from the left in LTR and right in RTL => clamp(minimum, preferred, maximum) */
+}
+
+.carousel-label {
+  font-size: 14px;
+  letter-spacing: 0.22em;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.dark .carousel-label {
+  color: #a8b3c2 !important;
+}
+
+.carousel-title {
+  font-size: clamp(32px, 5vw, 58px);
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.carousel-text {
+  display: block;
+  color: #5e5b5b;
+  font-size: 16px;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.dark .carousel-text {
+  color: #f3ecf1;
+}
+
+/* ************* SLIDE 1 *************/
+.gradient-title {
+  display: inline;
+  font-size: inherit;
+  font-weight: 700;
+  background: linear-gradient(90deg, #1688ff, #6c3cff, #a52cff);
+  -webkit-background-clip: text; /* Don't show the background everywhere. Show it only inside the letters.*/
+  -webkit-text-fill-color: transparent; /* makes the original text color transparent so the gradient can be seen. */
+  background-clip: text;
+}
+
+.view-projects-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #1688ff, #6c3cff, #a52cff);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.view-projects-btn:hover {
+  transform: translateY(-1px);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(108, 60, 255, 0.25);
+}
+
+.view-projects-btn:hover svg {
+  transform: translateX(3px);
+}
+
+.view-projects-btn:active {
+  color: #fff !important;
+  transform: scale(0.97);
+}
+
+/* ************* SLIDE 2 *************/
+.html-text {
+  color: #f55a2f;
+}
+
+.dark .html-text {
+  color: #e34f26;
+}
+
+.css-text {
+  color: #189af7;
+}
+
+.dark .css-text {
+  color: #61dafb;
+}
+
+/* ************* SLIDE 3 *************/
+.js-text {
+  color: #f7df1e;
+}
+
+.dark .js-text {
+  color: #f7df1e;
+}
+
+/* ************* SLIDE 4 *************/
+.react-text {
+  color: #28b2d8;
+}
+
+.dark .react-text {
+  color: #61dafb;
+}
+
+.explore-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 30px;
+  background-color: #28b2d8;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease-in;
+}
+
+.explore-btn:hover svg {
+  transform: translateX(3px);
+}
+
+.explore-btn:hover {
+  color: #ffffff;
+  background-color: #1596bd;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 5px rgba(40, 178, 216, 0.15);
+}
+
+.explore-btn:active {
+  color: #ffffff !important;
+  background-color: #0d7899 !important;
+  transform: scale(0.97);
+  box-shadow: 0 1px 3px rgba(40, 178, 216, 0.1);
+}
+
+/* ************* SLIDE 5 *************/
+.carousel-title-col {
+  display: flex;
+  flex-direction: column;
+  font-size: 58px;
+  line-height: 1.2;
+}
+
+.learn {
+  color: #333;
+}
+
+.dark .learn {
+  color: #e2e2e2;
+}
+
+.build {
+  color: #3b82f6;
+}
+
+.grow {
+  color: #333;
+}
+
+.dark .grow {
+  color: #e2e2e2;
+}
+
+/* =====================================
+PREV & NEXT ICON
+===================================== */
+#homeCarousel .carousel-control-prev,
+#homeCarousel .carousel-control-next {
+  width: 44px;
+  height: 44px;
+  background-color: #f5f5f7 !important;
+  border-radius: 50%;
+  top: 50%; /* This moves the top edge of the button to 50% of the parent's height. */
+  transform: translateY(
+    -50%
+  ); /* This moves the button up by 50% of its own height. */
+  transition: all 0.3s ease;
+}
+
+.dark #homeCarousel .carousel-control-prev,
+.dark #homeCarousel .carousel-control-next {
+  background-color: #1c1c1e !important;
+}
+
+#homeCarousel .carousel-control-prev {
+  left: 20px;
+}
+
+#homeCarousel .carousel-control-next {
+  right: 20px;
+}
+
+#homeCarousel .carousel-control-prev:hover,
+#homeCarousel .carousel-control-next:hover {
+  background-color: #e8e8ed !important;
+  opacity: 1;
+}
+
+.dark #homeCarousel .carousel-control-prev:hover,
+.dark #homeCarousel .carousel-control-next:hover {
+  background-color: #2c2c2e !important;
+}
+
+#homeCarousel .carousel-arrow {
+  width: 22px;
+  height: 22px;
+  color: #aeaeb2;
+  stroke-width: 1.6;
+}
+
+.dark #homeCarousel .carousel-arrow {
+  color: #d1d1d6;
+}
+
+/* =======================================================================
+TABLET
+======================================================================= */
+@media (max-width: 991.98px) {
+  #homeCarousel .carousel-content {
+    min-height: 400px;
+    padding-inline: 45px;
+  }
+
+  #homeCarousel .carousel-item img {
+    height: clamp(260px, 45vw, 420px);
+  }
+
+  #homeCarousel .carousel-heading {
+    /* Reduce top spacing on tablets */
+    padding-block-start: 30px;
+    /* Maintain responsive horizontal spacing */
+    padding-inline-start: clamp(20px, 3vw, 50px);
+  }
+
+  #homeCarousel .carousel-label {
+    font-size: 13px;
+  }
+
+  #homeCarousel .carousel-title,
+  #homeCarousel .carousel-title-col {
+    font-size: clamp(28px, 5vw, 44px);
+  }
+
+  #homeCarousel .carousel-text {
+    font-size: 15px;
+    max-width: 100% !important;
+  }
+
+  #homeCarousel .view-projects-btn,
+  #homeCarousel .explore-btn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  #homeCarousel .carousel-control-prev,
+  #homeCarousel .carousel-control-next {
+    width: 36px;
+    height: 36px;
+  }
+
+  #homeCarousel .carousel-control-prev {
+    left: 18px;
+  }
+
+  #homeCarousel .carousel-control-next {
+    right: 18px;
+  }
+
+  #homeCarousel .carousel-indicators button {
+    flex: 0 0 14px;
+    width: 14px !important;
+    height: 14px !important;
+  }
+
+  #homeCarousel .carousel-control-prev,
+  #homeCarousel .carousel-control-next {
+    width: 40px;
+    height: 40px;
+  }
+
+  #homeCarousel .carousel-arrow {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* =======================================================================
+   MOBILE
+======================================================================= */
+@media (max-width: 767.98px) {
+  #homeCarousel .carousel-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    /* Maintain consistent heading and image heights */
+    grid-template-rows: 260px clamp(220px, 65vw, 350px);
+    height: auto;
+    min-height: 0;
+    padding-inline: 0;
+    gap: 0;
+  }
+
+  #homeCarousel .carousel-heading {
+    grid-row: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 20px 24px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-self: stretch;
+    text-align: center;
+
+    box-sizing: border-box;
+  }
+
+  #homeCarousel .carousel-image-wrapper {
+    grid-row: 2;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  #homeCarousel .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform: scale(1.2);
+    transform-origin: center center;
+  }
+
+  #homeCarousel .carousel-label {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  #homeCarousel .carousel-title,
+  #homeCarousel .carousel-title-col {
+    font-size: clamp(24px, 7vw, 36px);
+    line-height: 1.2;
+  }
+
+  #homeCarousel .carousel-text {
+    font-size: 14px;
+    line-height: 1.5;
+    max-width: 430px !important;
+    text-align: center;
+    margin-top: 8px;
+  }
+
+  #homeCarousel .view-projects-btn,
+  #homeCarousel .explore-btn {
+    font-size: 12px;
+    padding: 7px 14px;
+    margin-top: 12px;
+  }
+
+  #homeCarousel .carousel-indicators {
+    bottom: 10px;
+  }
+
+  #homeCarousel .carousel-indicators button {
+    flex: 0 0 12px;
+    width: 12px !important;
+    height: 12px !important;
+  }
+
+  #homeCarousel .carousel-control-prev,
+  #homeCarousel .carousel-control-next {
+    top: 75%;
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  #homeCarousel .carousel-arrow {
+    width: 18px;
+    height: 18px;
+  }
+
+  #homeCarousel .carousel-control-prev,
+  #homeCarousel .carousel-control-next,
+  #homeCarousel .carousel-control-prev:hover,
+  #homeCarousel .carousel-control-next:hover,
+  .dark #homeCarousel .carousel-control-prev,
+  .dark #homeCarousel .carousel-control-next,
+  .dark #homeCarousel .carousel-control-prev:hover,
+  .dark #homeCarousel .carousel-control-next:hover {
+    background-color: transparent !important;
+    box-shadow: none;
+    border: none;
+    opacity: 1;
+  }
+
+  #homeCarousel .carousel-control-prev:hover .carousel-arrow,
+  #homeCarousel .carousel-control-next:hover .carousel-arrow {
+    color: #86868b;
+  }
+
+  .dark #homeCarousel .carousel-control-prev:hover .carousel-arrow,
+  .dark #homeCarousel .carousel-control-next:hover .carousel-arrow {
+    color: #aeaeb2;
+  }
+}
+
+/* =======================================================================
+   SMALL MOBILE
+======================================================================= */
+@media (max-width: 400px) {
+  #homeCarousel .carousel-control-prev,
+  #homeCarousel .carousel-control-next {
+    display: none !important;
+  }
+}
+
+/* ==========================================
+   PERSIAN - HOME CAROUSEL
+========================================== */
+html[lang="fa"] #homeCarousel .carousel-heading {
+  direction: rtl;
+  text-align: right;
+  align-items: flex-start;
+}
+
+html[lang="fa"] #homeCarousel .carousel-content {
+  direction: rtl;
+}
+
+html[lang="fa"] #homeCarousel .carousel-label,
+html[lang="fa"] #homeCarousel .carousel-title,
+html[lang="fa"] #homeCarousel .carousel-text {
+  direction: rtl;
+  text-align: right;
+}
+
+html[lang="fa"] #homeCarousel .view-projects-btn,
+html[lang="fa"] #homeCarousel .explore-btn {
+  direction: rtl;
+}
+
+html[lang="fa"] #homeCarousel .view-projects-btn svg,
+html[lang="fa"] #homeCarousel .explore-btn svg {
+  transform: rotate(180deg);
+  transition: transform 0.3s ease;
+}
+
+html[lang="fa"] #homeCarousel .view-projects-btn:hover svg,
+html[lang="fa"] #homeCarousel .explore-btn:hover svg {
+  transform: rotate(180deg) translateX(3px);
+}
+
+@media (max-width: 767.98px) {
+  html[lang="fa"] #homeCarousel .carousel-heading {
+    grid-row: 1;
+    align-items: center;
+    text-align: center;
+  }
+
+  html[lang="fa"] #homeCarousel .carousel-image-wrapper {
+    grid-row: 2;
+  }
+
+  html[lang="fa"] #homeCarousel .carousel-label,
+  html[lang="fa"] #homeCarousel .carousel-title,
+  html[lang="fa"] #homeCarousel .carousel-text {
+    text-align: center;
+  }
+}

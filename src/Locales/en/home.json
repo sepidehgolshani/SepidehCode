@@ -1,0 +1,82 @@
+{
+  "carousel": {
+    "slide1": {
+      "label": "WEB DEVELOPMENT",
+      "title": "Turning Ideas Into",
+      "highlight": "Powerful Websites",
+      "description": "Modern, responsive and high-performance digital experiences built with clarity and purpose.",
+      "button": "View Projects"
+    },
+    "slide2": {
+      "label": "FOUNDATION & DESIGN",
+      "description": "Clean structure, responsive layouts, and thoughtful styling for consistent experiences across every screen."
+    },
+    "slide3": {
+      "label": "INTERACTION & LOGIC",
+      "description": "Dynamic functionality, smooth interactions, and practical solutions that bring interfaces to life."
+    },
+    "slide4": {
+      "label": "MODERN DEVELOPMENT",
+      "description": "Reusable components, scalable interfaces, and efficient solutions for modern web applications.",
+      "button": "Explore more"
+    },
+    "slide5": {
+      "label": "CONTINUOUS GROWTH",
+      "learn": "Learn",
+      "build": "Build",
+      "grow": "Grow",
+      "description": "Continuous learning, thoughtful development, and steady progress toward better digital experiences."
+    }
+  },
+
+  "services": {
+    "heading": {
+      "label": "Front-End Development ",
+      "title": "Modern, responsive, and maintainable web experiences.",
+      "description": "Clean, funtional, and visually engaging websites."
+    },
+    "items": {
+      "frontend": {
+        "title": "Front-End Development",
+        "description": "Clean, semantic and maintainable websites built with HTML, CSS and JavaScript."
+      },
+      "react": {
+        "title": "React Development",
+        "description": "Modern and scalable React applications built with reusable and maintainable components."
+      },
+      "responsiveDesign": {
+        "title": "Responsive Web Design",
+        "description": "Modern and user-friendly interfaces that look great on desktop, tablet and mobile devices."
+      }
+    }
+  },
+
+  "techStack": {
+    "label": "TECH STACK",
+    "title": "Technologies & Tools",
+    "description": "Modern tools and technologies for web development."
+  },
+
+  "projects": {
+    "heading": {
+      "label": "PORTFOLIO",
+      "title": "Featured Projects",
+      "description": "A selection of projects built using modern web technologies."
+    },
+    "viewOnGithub": "View on GitHub",
+    "items": {
+      "beautyStore": {
+        "title": "Beauty & Skincare Store",
+        "description": "A modern e-commerce website for discovering and shopping beauty and skincare products, and a seamless shopping experience."
+      },
+      "electronicsStore": {
+        "title": "Electronics E-Commerce Platform",
+        "description": "A responsive online store for digital and electronic products, featuring product browsing, and a smooth shopping experience."
+      },
+      "portfolio": {
+        "title": "Personal Developer Portfolio",
+        "description": "A modern developer portfolio showcasing skills, and experience, with multilingual support, dark/light mode, and interactive UI components."
+      }
+    }
+  }
+}

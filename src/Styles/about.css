@@ -1,0 +1,764 @@
+/* =====================================
+GENERAL
+===================================== */
+.about-label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #b76e79;
+  margin-bottom: 8px;
+}
+
+.dark .about-label {
+  color: #d99aa3;
+}
+
+.about-title {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  margin-bottom: 8px;
+  color: #7a263a;
+}
+
+.dark .about-title {
+  color: #e6a0ad;
+}
+
+.about-description {
+  padding-right: 30px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.75;
+  color: #625e60;
+  text-align: justify;
+}
+
+.dark .about-description {
+  color: #c2b9bc;
+}
+
+/* =====================================
+ABOUT HEADER
+===================================== */
+.about-header {
+  background-color: #fbf4ee;
+  padding-top: 60px;
+  overflow: hidden;
+}
+
+.dark .about-header {
+  background-color: transparent;
+}
+
+/* HEADING */
+.about-heading {
+  max-width: 500px;
+}
+
+/* IMAGE */
+.about-header-image-section {
+  position: relative;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-header-image-wrapper {
+  position: relative;
+  width: 600px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 30% 10% 30% 10% / 30% 10% 30% 10%;
+}
+
+.about-header-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =====================================
+PROFESSIONAL STORY
+===================================== */
+.professional-section {
+  padding-top: 100px;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+.story-image-wrapper {
+  width: 100%;
+  max-width: 550px;
+  height: 340px;
+  overflow: hidden;
+  border-radius: 0px 40px 40px 0px;
+}
+
+.story-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* =====================================
+CAREER JOURNEY
+===================================== */
+.journey-section {
+  padding-top: 100px;
+  background-color: transparent;
+}
+
+.journey-wrapper {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.journey-wrapper .about-label {
+  margin-bottom: 32px;
+}
+
+/* TIMELINE */
+.timeline {
+  position: relative;
+  width: 100%;
+}
+
+.timeline-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 120px 40px 1fr;
+  column-gap: 18px;
+  min-height: 68px;
+}
+
+/* VERTICAL LINE */
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  bottom: 14px;
+  left: 158px;
+  width: 2px;
+  background-color: #e5d5d8;
+}
+
+.dark .timeline::before {
+  background-color: #49343a;
+}
+
+/* DATE */
+.timeline-date {
+  padding-top: 1px;
+  text-align: right;
+  color: #555a5d;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.dark .timeline-date {
+  color: #b8b9be;
+}
+
+/* MARKER (circle)*/
+.timeline-marker {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.timeline-marker span {
+  width: 14px;
+  height: 14px;
+  margin-top: 2px;
+  border-radius: 50%;
+  background-color: #c58a94;
+}
+
+.dark .timeline-marker span {
+  background-color: #d99aa5;
+}
+
+/* CURRENT ITEM */
+.timeline-item-current .timeline-marker span {
+  background-color: #7a263a;
+}
+
+.dark .timeline-item-current .timeline-marker span {
+  background-color: #a4495a !important;
+}
+
+/* CONTENT */
+.timeline-content {
+  padding-bottom: 28px;
+}
+
+.timeline-content h2 {
+  margin: 0 0 5px;
+  color: #18252c;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.dark .timeline-content h2 {
+  color: #e2dfe1;
+}
+
+.timeline-content p {
+  max-width: 500px;
+  margin: 0;
+  color: #777b7d;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.dark .timeline-content p {
+  color: #b5afb2;
+}
+
+/* =====================================
+CAREER APPROACH
+===================================== */
+.career-approach-section {
+  padding: 80px 0 100px;
+  background-color: transparent;
+}
+
+/* HEADING  */
+.career-approach-heading {
+}
+
+/*  CARDS  */
+.approach-card {
+  min-height: 122px;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 14px;
+  background-color: #ffffff;
+  border: 1px solid #e0e3e4;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(25, 35, 45, 0.05);
+  transition: all 0.25s ease;
+}
+
+.dark .approach-card {
+  background-color: #0f1214;
+  border: 1px solid #24282b;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+}
+
+.approach-card:hover {
+  transform: translateY(-3px);
+  border-color: #d1d6d8;
+  box-shadow: 0 10px 28px rgba(25, 35, 45, 0.09);
+}
+
+.dark .approach-card:hover {
+  background-color: #131719;
+  border-color: #343a3e;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.25);
+}
+
+/* ICON */
+.approach-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  /*  flex: 0 0 42px; — Sets the flex item to a fixed 42px size, preventing it from growing or shrinking.
+      flex-grow: 0 ,  flex-shrink: 0 ,  flex-basis: 42px  */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 19px;
+  transition: all 0.25s ease;
+}
+
+.approach-card:hover .approach-icon {
+  transform: scale(1.08);
+}
+
+/* ICON COLORS */
+.approach-icon {
+  color: #8f4a58;
+  background-color: #f7e8eb;
+}
+
+.dark .approach-icon {
+  color: #d99aa5;
+  background-color: #302126;
+}
+
+/*  CARD CONTENT */
+.approach-content {
+  min-width: 0; /* Allows a flex item to shrink below its content’s default width and prevents overflow. */
+  padding-top: 1px;
+}
+
+.approach-content h3 {
+  margin: 0 0 7px;
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #20252a;
+}
+
+.dark .approach-content h3 {
+  color: #e2dfe1;
+}
+
+.approach-content p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #777f87;
+}
+
+.dark .approach-content p {
+  color: #b0b6bd;
+}
+
+/* ===================================================================
+   TABLET
+=================================================================== */
+@media (max-width: 991px) {
+  /* =========================
+     GENERAL
+  ========================= */
+  .about-header,
+  .professional-section,
+  .career-approach-section {
+    padding: 60px 0;
+  }
+
+  .about-title {
+    font-size: 40px;
+    line-height: 1.2;
+  }
+
+  .about-description {
+    padding-right: 0;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* =========================
+     ABOUT HEADER
+  ========================= */
+  .about-header .row {
+    row-gap: 20px !important;
+  }
+
+  .about-heading {
+    max-width: 100%;
+  }
+
+  .about-header-image-section {
+    min-height: 300px;
+  }
+
+  .about-header-image-wrapper {
+    width: 100%;
+    max-width: 550px;
+    height: 360px;
+    margin: 0 auto;
+  }
+
+  /* =========================
+     PROFESSIONAL STORY
+  ========================= */
+  .professional-section {
+    padding-top: 40px;
+  }
+
+  .professional-section .row {
+    row-gap: 20px !important;
+  }
+
+  .story-image-wrapper {
+    max-width: 90%;
+    height: 370px;
+    border-radius: 0 35px 35px 0;
+    overflow: hidden;
+  }
+
+  .story-image {
+    object-position: center;
+  }
+
+  .professional-story-heading {
+    margin: 0 auto;
+    max-width: 800px;
+    padding: 0px 30px;
+  }
+
+  /* =========================
+     CAREER JOURNEY
+  ========================= */
+
+  .journey-section {
+    padding: 30px 0 10px;
+  }
+
+  .journey-wrapper {
+    max-width: 650px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 105px 40px 1fr;
+    column-gap: 14px;
+  }
+
+  .timeline::before {
+    left: 138px;
+  }
+
+  .timeline-date {
+    font-size: 0.85rem;
+  }
+
+  .timeline-content h2 {
+    font-size: 0.95rem;
+  }
+
+  .timeline-content p {
+    max-width: 100%;
+    font-size: 0.8rem;
+  }
+
+  /* =========================
+     CAREER APPROACH
+  ========================= */
+  .career-approach-section {
+    margin-bottom: 30px;
+  }
+
+  .career-approach-heading {
+    padding: 0 10px;
+  }
+
+  .approach-card {
+    min-height: 130px;
+    padding: 18px 14px;
+  }
+
+  .approach-content h3 {
+    font-size: 15px;
+  }
+
+  .approach-content p {
+    font-size: 12px;
+    line-height: 1.55;
+  }
+}
+
+/* =====================================================
+   MOBILE
+   max-width: 576px
+===================================================== */
+
+@media (max-width: 576px) {
+  /* =========================
+     GENERAL
+  ========================= */
+  .about-header,
+  .professional-section,
+  .career-approach-section {
+    padding: 60px 0;
+  }
+
+  .about-label {
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    margin-bottom: 7px;
+  }
+
+  .about-title {
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+  }
+
+  .about-description {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  /* =========================
+     ABOUT HEADER
+  ========================= */
+
+  .about-header .row {
+    row-gap: 35px !important;
+  }
+
+  .about-heading {
+    padding: 0 16px !important;
+  }
+
+  .about-header-image-section {
+    min-height: 280px;
+    padding: 0 16px !important;
+  }
+
+  .about-header-image {
+    object-position: top center;
+  }
+
+  .about-header-image-wrapper {
+    width: 100%;
+    height: 280px;
+    border-radius: 25% 8% 25% 8% / 25% 8% 25% 8%;
+  }
+  /* =========================
+     PROFESSIONAL STORY
+  ========================= */
+  .professional-section .row {
+    row-gap: 35px !important;
+  }
+
+  .story-image-wrapper {
+    width: 100%;
+    height: 260px;
+    border-radius: 0 30px 30px 0;
+  }
+
+  .story-image {
+  }
+
+  .professional-story-heading {
+    padding: 0 10px;
+  }
+
+  .professional-story-heading .about-title {
+    font-size: 30px;
+  }
+
+  /* =========================
+     CAREER JOURNEY
+  ========================= */
+
+  .journey-section {
+    padding: 35px 10px 15px;
+  }
+
+  .journey-wrapper {
+    max-width: 100%;
+  }
+
+  .journey-wrapper .about-label {
+    margin-bottom: 25px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 80px 30px 1fr;
+    column-gap: 10px;
+    min-height: 70px;
+  }
+
+  .timeline::before {
+    left: 104px;
+    top: 8px;
+    bottom: 14px;
+  }
+
+  .timeline-date {
+    font-size: 0.72rem;
+    line-height: 1.35;
+  }
+
+  .timeline-marker span {
+    width: 12px;
+    height: 12px;
+    margin-top: 2px;
+  }
+
+  .timeline-content {
+    padding-bottom: 24px;
+  }
+
+  .timeline-content h2 {
+    font-size: 0.88rem;
+    line-height: 1.3;
+    margin-bottom: 5px;
+  }
+
+  .timeline-content p {
+    font-size: 0.72rem;
+    line-height: 1.5;
+    text-align: justify;
+  }
+
+  /* =========================
+     CAREER APPROACH
+  ========================= */
+  .career-approach-heading .about-title {
+    font-size: 32px;
+    margin-bottom: 25px !important;
+  }
+
+  .career-approach-heading .row {
+    row-gap: 10px !important;
+  }
+
+  .approach-card {
+    min-height: auto;
+    padding: 18px 14px;
+    gap: 14px;
+  }
+
+  .approach-icon {
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+    font-size: 17px;
+  }
+
+  .approach-content h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+  }
+
+  .approach-content p {
+    font-size: 11.5px;
+    line-height: 1.55;
+  }
+}
+
+/* ==========================================
+   PERSIAN - ABOUT HEADER
+   ========================================== */
+@media (min-width: 992px) {
+  html[lang="fa"] .about-header .row {
+    flex-direction: row-reverse;
+  }
+}
+
+html[lang="fa"] .about-header .about-heading {
+  direction: rtl;
+  text-align: right;
+  margin: 0 auto;
+}
+
+html[lang="fa"] .about-header .about-description {
+  direction: rtl;
+  text-align: justify;
+  padding-right: 0px !important;
+  padding-left: 30px;
+}
+
+/* ==========================================
+   PERSIAN - PROFESSIONAL STORY
+   ========================================== */
+@media (min-width: 992px) {
+  html[lang="fa"] .professional-section .row {
+    flex-direction: row-reverse;
+  }
+
+  html[lang="fa"] .story-image-wrapper {
+    padding-right: 0;
+    margin-left: 20px;
+    border-radius: 40px 0px 0px 40px;
+  }
+
+  html[lang="fa"] .professional-story-heading .about-description {
+    padding-left: 50px !important;
+  }
+}
+
+html[lang="fa"] .professional-story-heading {
+  direction: rtl;
+  text-align: right;
+  margin-left: auto;
+  margin-right: 0px;
+}
+
+/* Persian description */
+html[lang="fa"] .professional-story-heading .about-description {
+  direction: rtl;
+  text-align: justify;
+  padding-right: 0px;
+  padding-left: 0px;
+}
+
+@media (max-width: 991px) {
+  html[lang="fa"] .professional-story-heading .about-description {
+    padding-left: 20px !important;
+  }
+}
+
+/* ==========================================
+   PERSIAN - CAREER JOURNEY
+   ========================================== */
+html[lang="fa"] .journey-wrapper > .about-label {
+  direction: rtl;
+  text-align: right;
+}
+
+html[lang="fa"] .timeline-item {
+  direction: rtl;
+  grid-template-columns: 120px 40px minmax(0, 1fr);
+}
+
+html[lang="fa"] .timeline::before {
+  left: auto;
+  right: 158px;
+}
+
+html[lang="fa"] .timeline-date {
+  direction: ltr;
+  text-align: left;
+}
+
+html[lang="fa"] .timeline-content {
+  direction: rtl;
+  text-align: right;
+}
+
+html[lang="fa"] .timeline-content h2,
+html[lang="fa"] .timeline-content p {
+  direction: rtl;
+  text-align: right;
+}
+
+@media (max-width: 991px) {
+  html[lang="fa"] .timeline-item {
+    grid-template-columns: 105px 40px minmax(0, 1fr);
+  }
+
+  html[lang="fa"] .timeline::before {
+    right: 138px;
+  }
+}
+
+@media (max-width: 576px) {
+  html[lang="fa"] .timeline-item {
+    grid-template-columns: 80px 30px minmax(0, 1fr);
+    column-gap: 10px;
+  }
+
+  html[lang="fa"] .timeline::before {
+    right: 104px;
+  }
+}
+
+
+/* ==========================================
+   PERSIAN - CAREER APPROACH
+   ========================================== */
+/* Icon on the right, content on the left */
+html[lang="fa"] .approach-card {
+  flex-direction: row-reverse;
+  align-items: flex-start;
+}
+

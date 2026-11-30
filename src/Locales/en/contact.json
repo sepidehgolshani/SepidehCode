@@ -1,0 +1,74 @@
+{
+  "header": {
+    "label": "LET'S CONNECT",
+    "title": "Get In",
+    "highlight": "Touch",
+    "description": "Have a question, a project idea? I'd love to hear from you. Feel free to reach out using the form or through any of the channels below."
+  },
+
+  "form": {
+    "heading": {
+      "title": "Send a Message",
+      "description": "Fill out the form below and I will get back to you as soon as possible."
+    },
+    "fields": {
+      "name": "Your Name *",
+      "email": "Your Email *",
+      "subject": "Subject *",
+      "message": "Your Message *"
+    },
+    "validation": {
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address.",
+      "subjectRequired": "Subject is required",
+      "messageRequired": "The message is empty"
+    },
+    "success": {
+      "title": "Message sent!",
+      "description": "Your message was sent successfully."
+    },
+    "submit": {
+      "sending": "Sending ...",
+      "send": "Send Message"
+    },
+    "contactInfo": {
+      "title": "Contact Information",
+      "description": "You can also reach me through this channel.",
+      "email": "Email",
+      "location": "Location",
+      "locationValue": "Istanbul, Türkiye"
+    },
+    "availability": {
+      "title": "Currently available",
+      "description": "Open to new opportunities and exciting projects."
+    }
+  },
+
+  "contactFAQs": {
+    "heading": {
+      "title": "Frequently Asked Questions",
+      "description": "Quick answers to common questions",
+      "button": "View All FAQs"
+    },
+    "items": {
+      "projects": {
+        "question": "What types of projects are available for collaboration?",
+        "answer": "Projects involving front-end development, responsive websites, modern user interfaces, and web applications are welcome."
+      },
+      "technologies": {
+        "question": "What technologies are used?",
+        "answer": "Projects are primarily developed using HTML, CSS, JavaScript, Bootstrap, and React, with a focus on responsive and user-friendly experiences."
+      },
+      "contact": {
+        "question": "How can a project or collaboration be discussed?",
+        "answer": "Use the contact form or available contact details to share project requirements, ideas, or collaboration opportunities."
+      }
+    },
+    "cta": {
+      "title": "Let's Build Something",
+      "highlight": "Great Together!",
+      "description": "New projects, collaborations, and creative opportunities are welcome. Whether you have a project in mind or are exploring a collaboration, get in touch to discuss your ideas and explore the possibilities."
+    }
+  }
+}

@@ -1,0 +1,104 @@
+/* the website layout LTR for all languages */
+html,
+body {
+  direction: ltr;
+  font-size: 100%; /* default  font-size: 16px */
+  scroll-behavior: smooth !important;
+}
+
+/* Persian font only */
+html[lang="fa"] body {
+  font-family: "Vazirmatn", sans-serif;
+}
+
+/* Apply RTL only to Persian text */
+html[lang="fa"] p,
+html[lang="fa"] h1,
+html[lang="fa"] h2,
+html[lang="fa"] h3,
+html[lang="fa"] h4,
+html[lang="fa"] h5,
+html[lang="fa"] h6,
+html[lang="fa"] li,
+html[lang="fa"] a,
+html[lang="fa"] .text-content {
+  direction: rtl !important;
+}
+
+body {
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  color: rgb(29, 29, 31);
+  background-color: rgb(255, 255, 255);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none !important;
+}
+
+ul {
+  list-style: none !important;
+  padding-left: 0 !important;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  margin-top: auto;
+}
+
+/* =========================
+   GLOBAL AUTOFILL STYLING
+   ========================= */
+
+/* Light Mode */
+.light .custom-input:-webkit-autofill,
+.light .custom-input:-webkit-autofill:hover,
+.light .custom-input:-webkit-autofill:focus,
+.light .custom-input:-webkit-autofill:active {
+  box-shadow: 0 0 0 1000px #f9fafb inset !important;
+  -webkit-text-fill-color: #212121 !important;
+  caret-color: #212121 !important;
+}
+
+/* Dark Mode */
+.dark .custom-input:-webkit-autofill,
+.dark .custom-input:-webkit-autofill:hover,
+.dark .custom-input:-webkit-autofill:focus,
+.dark .custom-input:-webkit-autofill:active {
+  box-shadow: 0 0 0 1000px #1c1c1e inset !important;
+  -webkit-text-fill-color: #f5f5f5 !important;
+  caret-color: #f5f5f5 !important;
+}
+
