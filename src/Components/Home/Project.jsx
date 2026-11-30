@@ -33,7 +33,7 @@ export const Project = () => {
       description: t("home.projects.items.portfolio.description"),
       image: projectImage3,
       technologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "React"],
-      githubUrl: "https://sepidehgolshani.github.io/SepidehCode/",
+      githubUrl: "https://github.com/sepidehgolshani/SepidehCode.git",
     },
   ];
 
